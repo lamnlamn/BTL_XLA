@@ -1,0 +1,30 @@
+{
+  "weights": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\boruszyn_90e24031a670_20261215_210419\\weights\\best.pt",
+  "source": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\outputs\\orthomosaic_cog.tif",
+  "source_crs": "EPSG:32617",
+  "output_crs": "WGS84 longitude, latitude",
+  "bbox": "pixel edges on full image, origin top left",
+  "point": "interior point",
+  "tile_side": 640,
+  "confidence_threshold": 0.25,
+  "raw": 284,
+  "min_fragment_pixels": 64,
+  "review_only_roads": 36,
+  "review_min_conf": 0.05,
+  "objects": 201,
+  "counts": {
+    "building": 43,
+    "vehicle": 10,
+    "tree_crown": 100,
+    "grass": 48
+  },
+  "colors": {
+    "building": "#fb7185",
+    "vehicle": "#0284ff",
+    "tree_crown": "#16a34a",
+    "road": "#f59e0b",
+    "grass": "#bef264"
+  },
+  "surfaces": "union per class, max contributing score",
+  "test_data": null
+}

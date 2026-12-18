@@ -1,0 +1,44 @@
+{
+  "weights": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\uav_4d1c202112cd_20261215_214443\\weights\\best.pt",
+  "source": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\outputs\\orthomosaic_cog.tif",
+  "width": 5598,
+  "height": 7239,
+  "transform": [
+    0.049997705903701006,
+    0.0,
+    274798.8369122051,
+    0.0,
+    -0.049997705782774335,
+    4603435.6113817105
+  ],
+  "imgsz": 512,
+  "primary_tile": "highest confidence contributing tile, offsets already applied in CSV",
+  "box_geometry": "axis-aligned pixel envelope of the final mask transformed at all four corners",
+  "source_crs": "EPSG:32617",
+  "output_crs": "WGS84 longitude, latitude",
+  "bbox": "pixel edges on full image, origin top left",
+  "point": "interior point",
+  "tile_side": 640,
+  "confidence_threshold": 0.25,
+  "raw": 506,
+  "min_fragment_pixels": 64,
+  "review_only_roads": 0,
+  "review_min_conf": null,
+  "objects": 192,
+  "counts": {
+    "building": 28,
+    "vehicle": 18,
+    "tree_crown": 48,
+    "road": 32,
+    "grass": 66
+  },
+  "colors": {
+    "building": "#fb7185",
+    "vehicle": "#0284ff",
+    "tree_crown": "#16a34a",
+    "road": "#f59e0b",
+    "grass": "#bef264"
+  },
+  "surfaces": "union per class, max contributing score",
+  "test_data": null
+}

@@ -1,0 +1,44 @@
+{
+  "class_thresholds": {
+    "building": 0.072072,
+    "vehicle": 0.377377,
+    "tree_crown": 0.164164,
+    "road": 0.235235,
+    "grass": 0.164164
+  },
+  "validation_operating_points": {
+    "building": {
+      "confidence": 0.072072,
+      "precision": 0.7586293359246608,
+      "recall": 0.7954545454545454,
+      "f1": 0.7766056398974874
+    },
+    "vehicle": {
+      "confidence": 0.377377,
+      "precision": 0.7999521677423347,
+      "recall": 0.7270770498550054,
+      "f1": 0.7617756824094788
+    },
+    "tree_crown": {
+      "confidence": 0.164164,
+      "precision": 0.5688423497337345,
+      "recall": 0.6056113436137796,
+      "f1": 0.5866512774032917
+    },
+    "road": {
+      "confidence": 0.235235,
+      "precision": 0.8181040288783905,
+      "recall": 0.4997623104617486,
+      "f1": 0.6204841074779195
+    },
+    "grass": {
+      "confidence": 0.164164,
+      "precision": 0.6057429594197863,
+      "recall": 0.48717554436640587,
+      "f1": 0.5400277421951
+    }
+  },
+  "dataset": "02a100eff77e",
+  "weights_sha256": "bce4d0217936e9110ee6ec306d6e11cdcf5b5883005bbf05546e53ccfc528b92",
+  "method": "Per-class mask F1 on validation only, confidence range 0.05 through 0.95. AP evaluation remains unchanged."
+}

@@ -1,0 +1,25 @@
+2
+3. So sánh V4 và V5
+Đo cùng imgsz 512, batch 4 và cùng nhãn. Kích thước mạng và checkpoint được chọn trên 
+validation 15 ô. Bảng test giữ nguyên, chỉ dùng sau khi chốt. Trạng thái đạt dùng chỉ số gốc 
+trước làm tròn. AP và mAP không phải phần trăm số vật thể được nhận đúng.
+Box AP trong bảng đo khung bao mặt nạ, theo quy ước CSV và áp dụng giống nhau cho V4/V5. 
+Nhánh detection gốc trên 7 ô TIF có box mAP50 V4 0,561, V5 0,737. Số đầy đủ ở native_results 
+của benchmark.json. Mask AP và nhãn giữ nguyên.
+Tập V4 box V5 box V4 mask V5 mask Đạt mốc
+Validation cố định, 11 ô 0,581 0,606 0,609 0,614 Chưa
+Test hỗn hợp, 16 ô 0,641 0,660 0,662 0,681 Chưa
+Test FloodNet nội bộ, 9 ô 0,684 0,664 0,709 0,696 Chưa
+Test TIF cũ, 7 ô 0,561 0,737 0,555 0,695 Chưa
+TIF bổ sung, 11 ô 0,808 0,740 0,818 0,711 Chưa
+Lớp trên 7 ô TIF V4 mask AP50 V5 mask AP50
+Nhà 0,484 0,916
+Xe 0,947 1,000
+Tán cây 0,621 0,539
+Đường 0,450 0,667
+Cỏ 0,272 0,356
+Trên 7 ô TIF, Precision/Recall mặt nạ 0,690/0,740. mAP50–95 khung 0,461, mặt nạ 0,410. Tập 
+nhỏ có 3 nhà, 10 xe, 16 nhãn tán cây, 2 vùng đường và 5 vùng cỏ.
+Tập FloodNet là phần test nội bộ được chia từ dữ liệu có nhãn, không phải benchmark chính 
+thức. Các ô kiểm thử TIF đã từng được xem khi phát triển mô hình. Có thêm các vùng khác của 
+cùng TIF trong train/val, nên kết quả TIF phản ánh khả năng ở cùng địa điểm.

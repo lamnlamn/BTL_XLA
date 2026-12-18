@@ -1,0 +1,43 @@
+{
+  "objects": 192,
+  "valid_geojson_features": 384,
+  "counts": {
+    "building": 28,
+    "vehicle": 18,
+    "tree_crown": 48,
+    "road": 32,
+    "grass": 66
+  },
+  "max_roundtrip_error_pixels": 4.470348358154297e-08,
+  "source": {
+    "file": "orthomosaic_cog.tif",
+    "sha256": "cca1835c4042b8e7ea99463c6adad830eff6e6677840560ff246e654641479d0",
+    "width": 5598,
+    "height": 7239,
+    "source_crs": "EPSG:32617",
+    "transform": [
+      0.049997705903701006,
+      0.0,
+      274798.8369122051,
+      0.0,
+      -0.049997705782774335,
+      4603435.6113817105
+    ],
+    "bbox_wgs84": [
+      -83.70021629175643,
+      41.54763731692974,
+      -83.69672852193312,
+      41.550972488109004
+    ],
+    "raw_cog_match": true,
+    "photos": 87,
+    "gps": 87,
+    "camera_in_bounds": 87,
+    "camera_over_valid_pixels": 87,
+    "camera_median_lonlat": [
+      -83.69854605555555,
+      41.54945130555556
+    ],
+    "note": "Camera locations test area consistency only. No independent surveyed control points."
+  }
+}

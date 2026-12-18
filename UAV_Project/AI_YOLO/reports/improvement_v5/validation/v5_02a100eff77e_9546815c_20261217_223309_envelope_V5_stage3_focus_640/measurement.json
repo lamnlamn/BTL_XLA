@@ -1,0 +1,7 @@
+{
+  "weights_sha256": "414413fa2e2f7e05e0a1d5d75b6ef3e30f36400d90eeacfcc2d391ac69edacca",
+  "data": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\02a100eff77e\\data.yaml",
+  "imgsz": 640,
+  "split": "val",
+  "protocol": "mask_envelope"
+}

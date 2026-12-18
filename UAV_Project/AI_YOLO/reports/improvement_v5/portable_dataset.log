@@ -1,0 +1,2 @@
+{"version": "02a100eff77e", "images": {"train": 190, "val": 15, "test": 16}, "polygons": {"train": {"building": 276, "vehicle": 307, "grass": 605, "tree_crown": 606, "road": 143}, "val": {"road": 18, "grass": 41, "building": 44, "tree_crown": 61, "vehicle": 11}, "test": {"building": 32, "vehicle": 47, "tree_crown": 74, "road": 10, "grass": 44}}}
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\delivery\nguoi3_v5_20261217\AI_YOLO\dataset\segment\versions\02a100eff77e\data.yaml

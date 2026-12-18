@@ -1,0 +1,9 @@
+train: train.txt
+val: ../../versions/02a100eff77e/images/val
+test: ../../versions/02a100eff77e/images/test
+names:
+- building
+- vehicle
+- tree_crown
+- road
+- grass

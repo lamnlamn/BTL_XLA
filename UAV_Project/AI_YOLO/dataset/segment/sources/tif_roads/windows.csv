@@ -1,0 +1,3 @@
+tile,split,x,y,width,height,review
+road_train,train,1024,6500,640,320,Manually traced road and grass; cast shadows included in lawn. At least 160px from existing tests.
+road_val,val,1150,1150,500,144,Manually traced road and grass; cast shadows included in lawn. At least 160px from existing tests.

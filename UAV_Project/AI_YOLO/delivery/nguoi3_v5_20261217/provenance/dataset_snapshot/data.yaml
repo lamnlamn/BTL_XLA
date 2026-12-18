@@ -1,0 +1,9 @@
+train: images/train
+val: images/val
+test: images/test
+names:
+- building
+- vehicle
+- tree_crown
+- road
+- grass

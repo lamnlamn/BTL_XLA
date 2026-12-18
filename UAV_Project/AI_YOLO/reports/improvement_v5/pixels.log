@@ -1,0 +1,10 @@
+V4 {'split': 'combined18', 'category': 'building', 'intersection': 214819, 'predicted': 249797, 'reference': 340267, 'pixel_precision': 0.859974, 'pixel_recall': 0.631325, 'pixel_IoU': 0.572477}
+V4 {'split': 'combined18', 'category': 'vehicle', 'intersection': 31661, 'predicted': 34298, 'reference': 45419, 'pixel_precision': 0.923115, 'pixel_recall': 0.697087, 'pixel_IoU': 0.658836}
+V4 {'split': 'combined18', 'category': 'tree_crown', 'intersection': 221550, 'predicted': 296949, 'reference': 927735, 'pixel_precision': 0.746088, 'pixel_recall': 0.238807, 'pixel_IoU': 0.220858}
+V4 {'split': 'combined18', 'category': 'road', 'intersection': 392960, 'predicted': 584330, 'reference': 566359, 'pixel_precision': 0.672497, 'pixel_recall': 0.693836, 'pixel_IoU': 0.518602}
+V4 {'split': 'combined18', 'category': 'grass', 'intersection': 1637666, 'predicted': 3441384, 'reference': 1733422, 'pixel_precision': 0.475874, 'pixel_recall': 0.944759, 'pixel_IoU': 0.462992}
+V5 {'split': 'combined18', 'category': 'building', 'intersection': 284031, 'predicted': 439157, 'reference': 340267, 'pixel_precision': 0.646764, 'pixel_recall': 0.83473, 'pixel_IoU': 0.573345}
+V5 {'split': 'combined18', 'category': 'vehicle', 'intersection': 43569, 'predicted': 50738, 'reference': 45419, 'pixel_precision': 0.858706, 'pixel_recall': 0.959268, 'pixel_IoU': 0.828497}
+V5 {'split': 'combined18', 'category': 'tree_crown', 'intersection': 299830, 'predicted': 426699, 'reference': 927735, 'pixel_precision': 0.702673, 'pixel_recall': 0.323185, 'pixel_IoU': 0.284306}
+V5 {'split': 'combined18', 'category': 'road', 'intersection': 183598, 'predicted': 207418, 'reference': 566359, 'pixel_precision': 0.885159, 'pixel_recall': 0.324172, 'pixel_IoU': 0.311089}
+V5 {'split': 'combined18', 'category': 'grass', 'intersection': 1588120, 'predicted': 3782730, 'reference': 1733422, 'pixel_precision': 0.419834, 'pixel_recall': 0.916176, 'pixel_IoU': 0.404304}

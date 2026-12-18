@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm tra dự đoán UAV</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.48 system-ui;background:#f3f5f7;color:#173343}
+main{display:grid;grid-template-columns:320px 1fr;height:100vh}
+aside{padding:24px;overflow:auto;border-right:1px solid #dacfc1;background:white}
+h1{font-size:22px;letter-spacing:-.5px;margin:4px 0 10px;line-height:1.25}
+small{font-size:12px;letter-spacing:.1em;font-weight:650;color:#176453}
+p{margin:8px 0;font-size:14px}hr{border:0;border-top:1px solid #d3e1e5;margin:17px 0}
+input,select,button{accent-color:#126d59;font:inherit}input[type=range]{width:100%;margin:8px 0}
+button,select{background:white;padding:6px 10px;color:inherit;border:1px solid #bed0d3;border-radius:6px;cursor:pointer}
+button:hover{background:#e2f2ec}button:focus-visible,select:focus-visible{outline:2px solid #065947}
+label{display:flex;align-items:center;gap:8px;padding:4px 0;cursor:pointer}
+i{width:13px;height:13px;display:inline-block;border-radius:3px}
+strong{margin-left:auto;font-variant-numeric:tabular-nums}#info{font-size:14px;word-break:break-word}
+#scene{overflow:auto;background:#16242c;overscroll-behavior:contain}
+svg{display:block;margin:auto;max-width:none;touch-action:pan-x pan-y}
+path,rect{vector-effect:non-scaling-stroke;stroke-width:1.6;fill-opacity:.09;cursor:pointer;fill-rule:evenodd}
+g:hover path,g:hover rect,g.chosen path,g.chosen rect{stroke:white;fill-opacity:.38;stroke-width:2.5}
+[data-show=mask] rect,[data-show=box] path,[data-show=raw] g{display:none}
+nav{display:flex;gap:5px;align-items:center;flex-wrap:wrap}a{color:#076753}
+@media(max-width:760px){main{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:12px 18px;max-height:45vh}hr{margin:8px 0}#filters{display:flex;flex-wrap:wrap;gap:0 12px}}
+</style>
+<main>
+<aside>
+<small>MODULE 2 / YOLO26n-seg</small>
+<h1>Kiểm tra dự đoán UAV</h1>
+<p id="total"></p>
+<p>Chọn một vùng trên ảnh để xem mã đối tượng, khung bao và tọa độ. Các vùng là dự đoán của mô hình.</p>
+<hr>
+<nav><select id="mode" aria-label="Hiển thị"><option value="mask">Mặt nạ</option><option value="box">Khung bao</option><option value="raw">Ảnh gốc</option></select>
+<button id="less" aria-label="Thu nhỏ">−</button><button id="fit">Vừa ảnh</button><button id="more" aria-label="Phóng to">+</button></nav>
+<hr>
+<div id="filters"></div>
+<label for="cut">Độ tin cậy tối thiểu<strong id="value">0,25</strong></label>
+<input id="cut" type="range" min="25" max="100" step="1" value="25">
+<hr>
+<div id="info">Ảnh gốc 5.598 × 7.239 pixel. Trục x hướng sang phải, trục y hướng xuống dưới.</div>
+<hr>
+<p><a href="detections.csv">CSV tọa độ</a> &nbsp; <a href="detections.geojson">Mặt nạ</a> &nbsp; <a href="boxes.geojson">Khung</a></p>
+<p>Vùng đường và cỏ được gộp theo lớp. Điểm hiển thị là mức cao nhất trong vùng. Thao tác lọc chỉ thay đổi chế độ xem.</p>
+</aside>
+<div id="scene"><svg id="map" data-show="mask" xmlns="http://www.w3.org/2000/svg" aria-label="Dự đoán trên ảnh trực giao"><image href="base.jpg" preserveAspectRatio="none"/></svg></div>
+</main>
+<script>
+const data=__PAYLOAD__;
+const el=id=>document.getElementById(id), mapEl=el("map"), scene=el("scene"), fmt=n=>n.toFixed(3).replace('.',',');
+el("cut").min=String(Math.floor((data.min_conf??.25)*100));el("cut").value=el("cut").min;
+el("info").textContent="Ảnh gốc "+data.w.toLocaleString("vi-VN")+" × "+data.h.toLocaleString("vi-VN")+" pixel. Trục x hướng sang phải, trục y hướng xuống dưới.";
+mapEl.setAttribute("viewBox","0 0 "+data.w+" "+data.h);
+mapEl.firstElementChild.setAttribute("width",data.w);
+mapEl.firstElementChild.setAttribute("height",data.h);
+let zoom=1, active=null;
+function resize(k=zoom){
+ const x=(scene.scrollLeft+scene.clientWidth/2)/(mapEl.clientWidth||1),y=(scene.scrollTop+scene.clientHeight/2)/(mapEl.clientHeight||1);
+ zoom=Math.min(10,Math.max(1,k));
+ const scale=zoom*Math.min(scene.clientWidth/data.w,scene.clientHeight/data.h);
+ mapEl.style.width=scale*data.w+"px"; mapEl.style.height=scale*data.h+"px";
+ scene.scrollLeft=x*mapEl.clientWidth-scene.clientWidth/2;scene.scrollTop=y*mapEl.clientHeight-scene.clientHeight/2;
+}
+function display(d,g){
+ if(active)active.classList.remove("chosen");
+ active=g;
+ if(!d){el("info").textContent="Chọn đối tượng để xem chi tiết.";return}
+ g.classList.add("chosen");
+ el("info").innerHTML="<b>#"+d.id+" &nbsp; "+data.names[d.c]+" &nbsp; "+fmt(d.s)+"</b><br>Khung pixel ["+d.b.map(Math.round).join(", ")+"]<br>Kinh độ "+d.lon.toFixed(7)+"<br>Vĩ độ "+d.lat.toFixed(7)+"<br>Ô chính "+d.tile;
+}
+const checks=data.names.map((name,i)=>{
+ let label=document.createElement("label");
+ label.innerHTML='<input type="checkbox" checked><i style="background:'+data.colors[i]+'"></i>'+name+'<strong></strong>';
+ el("filters").appendChild(label);label.firstChild.onchange=filter;return label;
+});
+let layers=data.items.slice().sort((a,b)=>b.c-a.c).map(d=>{
+ const g=document.createElementNS("http://www.w3.org/2000/svg","g"),[x,y,r,b]=d.b;
+ g.setAttribute("stroke",data.colors[d.c]);g.setAttribute("fill",data.colors[d.c]);
+ g.innerHTML='<title>#'+d.id+' '+data.names[d.c]+' '+fmt(d.s)+'</title><path d="'+d.d+'"/><rect x="'+x+'" y="'+y+'" width="'+(r-x)+'" height="'+(b-y)+'"/>';
+ g.onclick=()=>display(d,g);mapEl.appendChild(g);return [d,g];
+});
+function filter(){
+ let count=data.names.map(()=>0),threshold=Number(el("cut").value)/100;
+ el("value").textContent=threshold.toFixed(2).replace(".",",");
+ layers.forEach(([d,g])=>{
+  const visible=checks[d.c].firstChild.checked&&d.s>=threshold;
+  g.style.display=visible?"":"none"; if(visible)count[d.c]++;else if(active===g)display(null,null);
+ });
+ checks.forEach((node,i)=>node.lastChild.textContent=count[i]);
+ el("total").textContent="Đã chọn "+count.reduce((a,b)=>a+b,0)+" / "+layers.length+" vùng.";
+}
+el("mode").onchange=e=>mapEl.dataset.show=e.target.value;
+el("cut").oninput=filter;el("more").onclick=()=>resize(zoom*1.6);el("less").onclick=()=>resize(zoom/1.6);
+el("fit").onclick=()=>resize(1);window.onresize=()=>resize();filter();resize();
+</script>
+</html>

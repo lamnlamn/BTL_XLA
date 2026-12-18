@@ -1,0 +1,33 @@
+# Publish the Person 3 AI module and the inputs needed to reproduce it.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/UAV_Project/
+/UAV_Project/*
+!/UAV_Project/AI_YOLO/
+!/UAV_Project/outputs/
+!/UAV_Project/reference/
+
+# Local Python environments and regenerable files.
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.cache
+*.tmp
+*.part
+~$*
+Thumbs.db
+.DS_Store
+
+# Local credentials and editor state.
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+**/.vscode/
+**/.idea/

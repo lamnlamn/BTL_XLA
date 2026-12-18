@@ -1,0 +1,18 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "ultralytics": "8.4.230",
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "rasterio": "1.5.2",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "pyproj": "3.8.0",
+    "opencv-python": "5.1.0.95",
+    "PyYAML": "6.0.4",
+    "shapely": "2.2.0",
+    "requests": "2.34.2"
+  },
+  "note": "Versions installed on the author's Windows CPU environment. Newer machines may require compatible binary wheels."
+}

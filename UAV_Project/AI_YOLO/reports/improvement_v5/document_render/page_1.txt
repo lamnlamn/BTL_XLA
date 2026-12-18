@@ -1,0 +1,27 @@
+1
+Bàn giao mô hình nhận diện UAV V5
+Người 3 / AI & Computer Vision / Cập nhật ngày 18 tháng 12 năm 2026
+V5 tiếp tục từ V4. Trên 7 ô TIF cố định, Mask AP50 nhà 0,916, đường 0,667, cỏ 0,356. Trạng 
+thái đạt đầy đủ mốc của tập này là chưa đạt. Đã xuất model, dữ liệu có nhãn và kết quả tọa độ để
+nhóm tiếp nhận, với các giới hạn ghi trong báo cáo.
+1. Mục tiêu và phạm vi
+Mục tiêu thực hành là mAP50 khung và mặt nạ từ 0,60, AP50 từng lớp từ 0,50. Trọng số được 
+chọn bằng validation, ưu tiên AP thấp nhất của nhà, đường và cỏ. Test được giữ nguyên ảnh, 
+nhãn và cách đo để đối chiếu V4/V5.
+ID Lớp Quy ước
+0 building Mái công trình nhìn thấy
+1 vehicle Từng xe, loại bóng
+2 tree_crown Tán hoặc cụm tán phân biệt được
+3 road Mặt đường giao thông, loại sân/bãi đỗ/lối riêng
+4 grass Mảng cỏ, loại đất canh tác và cây bụi hoang
+2. Dữ liệu và thay đổi
+Bản 02a100eff77e có 190 ảnh train, 15 val và 16 test. Thêm 91 ô cắt có nhãn từ các ảnh train 
+FloodNet đã có, chủ yếu tăng kích thước mái nhà trong ô và tăng ví dụ đường. Đây là các vùng 
+cắt bổ sung từ cùng ảnh, không phải 91 địa điểm mới.
+Bổ sung 4 ô train và 3 ô val từ TIF để phân biệt đường, cỏ, bóng đổ và nền sân. Các ô này cách 
+18 ô kiểm thử TIF cũ ít nhất 160 pixel. Chuyển mặt nạ mới sang đa giác có giữ lỗ để hạn chế
+nhãn cỏ phủ qua công trình hoặc sân.
+Đã thử ba lượt tinh chỉnh trên CPU với 35, 20 và 15 epoch. Các lượt dùng cùng năm lớp, ưu tiên 
+validation để chọn model. Cấu hình, lấy mẫu và nhật ký từng lượt nằm trong training của gói.
+Ảnh FloodNet theo nguồn BinaLab. Boruszyn do Andrew Zaborowski chụp, ghi công 
+OpenStreetMap-PL theo CC BY 3.0. Thông báo nguồn, biến đổi và giấy phép được giữ cùng gói.

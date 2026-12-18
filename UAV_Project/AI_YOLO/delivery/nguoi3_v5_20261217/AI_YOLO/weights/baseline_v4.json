@@ -1,0 +1,12 @@
+{
+  "chosen": "V4",
+  "run": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\uav_be5effc1a571_f678830a_20261217_201137",
+  "version": "be5effc1a571",
+  "criterion": "Highest Ultralytics fitness on the same 12 validation images at imgsz 512",
+  "scores": {
+    "V3": 0.6597275304594188,
+    "V4": 0.6997418615611337
+  },
+  "weights_sha256": "983462b7d0ac0209776dd95f0ae3b49592cf876897d493f631ab51fb865f7456",
+  "note": "All 18 TIF diagnostic tiles remain outside training. Six background training tiles from the same TIF were added after inspecting V3 errors. TIF results are development diagnostics, not a blind independent benchmark."
+}

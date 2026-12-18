@@ -1,0 +1,8 @@
+{
+  "base_version": "02a100eff77e",
+  "repetitions": {
+    "tif_lawn": 8,
+    "tif_roads": 4
+  },
+  "training_draws": 214
+}

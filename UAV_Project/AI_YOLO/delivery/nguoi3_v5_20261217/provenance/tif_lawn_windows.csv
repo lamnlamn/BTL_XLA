@@ -1,0 +1,6 @@
+tile,split,x,y,width,height,labels
+lawn_north_a,train,3040,160,320,320,Visually traced. Lawn includes cast shadows. Private bare yard is background.
+lawn_north_b,train,3360,160,320,320,Visually traced. Lawn includes cast shadows. Private bare yard is background.
+shadow_ground,train,2080,3920,320,220,Visually traced. Lawn includes cast shadows. Private bare yard is background.
+lawn_south_a,val,2720,4400,320,320,Visually traced. Lawn includes cast shadows. Private bare yard is background.
+lawn_south_b,val,3040,4400,320,320,Visually traced. Lawn includes cast shadows. Private bare yard is background.

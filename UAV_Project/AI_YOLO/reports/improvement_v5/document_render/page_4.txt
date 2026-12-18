@@ -1,0 +1,27 @@
+4
+5. Chạy lại và nâng cấp
+Giải nén toàn bộ gói. Mở BAT_DAU.md để xem các lệnh và mở results/kiem_tra.html để tra đối 
+tượng. Gói chỉ giữ một bản ảnh trong dataset/segment/sources. Lệnh check tạo lại snapshot từ
+nguồn có nhãn. Không kèm TIF gốc, bộ ảnh UAV gốc hoặc môi trường .venv.
+Trong AI_YOLO, chạy .\run.ps1 -Action check. Dự đoán bằng .\run.ps1 -Action infer -Source 
+'D:\data\site.tif'. Có thể truyền -PythonPath nếu dùng môi trường riêng. Trọng số và kích thước 
+mạng mặc định theo weights/best.pt và best.json.
+Bộ mới cần ảnh RGB và nhãn đầy đủ năm lớp, định dạng YOLO polygon hoặc CVAT for 
+images. Dùng .\run.ps1 -Action import -DatasetName campus_02 -Source 
+'D:\data\campus_02.zip', rà nhãn rồi chạy -Action train. Chia địa điểm trước khi cắt ô. Giữ test 
+ổn định và tạo run mới cho mỗi lần thử.
+6. Dọn project và giới hạn
+Đã xóa 763.5 MiB theo cleanup_done.json, gồm ảnh FloodNet không dùng, bản nháp, cache và 
+gói cũ đã có bản thay thế kiểm tra được. Giữ ảnh UAV gốc, TIF, WebODM, môi trường Python, 
+nguồn nhãn, checkpoint đối chứng và báo cáo lịch sử V4.
+Nhãn vẫn gồm nhãn phác và nhãn xấp xỉ từ semantic, chưa có người thứ hai xác nhận. Tán cây 
+nối nhau có thể gộp. Các lớp bề mặt có thể nhầm tại vùng che khuất hoặc khác mùa. Các kết quả
+trên mẫu nhỏ chưa chứng minh chất lượng ở địa điểm mới.
+Để nâng tiếp lớp cỏ, ưu tiên nhãn được rà độc lập tại mép đường, bóng cây và đất canh tác. Cần 
+thêm các khu vực kiểm thử riêng. Ba lượt tinh chỉnh chưa đủ để khẳng định đã đạt mốc trên mọi 
+lớp hoặc ảnh mới.
+Trang HTML được kiểm tra cấu trúc và tệp liên quan, chưa kiểm thử tương tác bằng trình duyệt. 
+Gói được chạy trên môi trường Python hiện có, chưa thử cài mới trên máy khác. requirements.txt 
+và environment.json ghi cấu hình đã sử dụng.
+FloodNet được công bố theo CDLA Permissive 1.0. Giữ DATA_SOURCES.md và thư mục 
+licenses khi bàn giao hoặc chia sẻ.

@@ -1,0 +1,14 @@
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 643.9±171.4 MB/s, size: 343.8 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\43d183df828e\labels\val.cache... 14 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 14/14 2.3Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 1/4 2.0s/it 0.6s<6.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 1.0it/s 1.0s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 3/4 1.6it/s 1.4s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 2.4it/s 1.7s
+                   all         14        171      0.558      0.565      0.579       0.37      0.676      0.556      0.605      0.327
+Speed: 0.8ms preprocess, 69.2ms inference, 0.0ms loss, 17.8ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\improvement_v5\validation\V4_512\val_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\improvement_v5\validation\V4_512\val_best\metrics.json

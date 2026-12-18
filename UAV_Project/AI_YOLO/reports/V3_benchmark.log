@@ -1,0 +1,70 @@
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 1794.5±416.5 MB/s, size: 362.7 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\4d1c202112cd\labels\val.cache... 11 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 11/11 3.1Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 1/3 1.3it/s 0.2s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 2/3 2.1it/s 0.5s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 4.3it/s 0.7s
+                   all         11        165       0.67      0.495       0.55      0.351       0.57      0.547      0.556      0.315
+Speed: 0.3ms preprocess, 32.6ms inference, 0.0ms loss, 13.1ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\val11\val_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\val11\val_best\metrics.json
+val11 {'metrics/precision(B)': 0.6704722781529616, 'metrics/recall(B)': 0.4949722562116429, 'metrics/mAP50(B)': 0.5504412672867722, 'metrics/mAP50-95(B)': 0.35149425253916994, 'metrics/precision(M)': 0.5700397652808221, 'metrics/recall(M)': 0.5468077247382779, 'metrics/mAP50(M)': 0.5559156391491488, 'metrics/mAP50-95(M)': 0.31469081248581254, 'fitness': 0.6661850650249825}
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 1782.6±706.0 MB/s, size: 364.0 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\4d1c202112cd\labels\test.cache... 16 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 16/16 6.7Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 25% ━━━───────── 1/4 2.0it/s 0.2s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 2.6it/s 0.4s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 3/4 3.1it/s 0.6s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 4.6it/s 0.9s
+                   all         16        207      0.644      0.643      0.662      0.441      0.664      0.661      0.663      0.391
+Speed: 0.4ms preprocess, 26.2ms inference, 0.0ms loss, 10.8ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\mixed16\test_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\mixed16\test_best\metrics.json
+mixed16 {'metrics/precision(B)': 0.6435390824763623, 'metrics/recall(B)': 0.6430222594859625, 'metrics/mAP50(B)': 0.6617841753536737, 'metrics/mAP50-95(B)': 0.44142802670140374, 'metrics/precision(M)': 0.663679656714991, 'metrics/recall(M)': 0.6610149381190655, 'metrics/mAP50(M)': 0.6629258065370789, 'metrics/mAP50-95(M)': 0.39067910305319004, 'fitness': 0.8321071297545938}
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 1246.0±105.4 MB/s, size: 219.6 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\subsets\flood9\labels\test.cache... 9 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 9/9 3.8Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 1/3 1.9it/s 0.2s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 2/3 2.5it/s 0.4s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 5.4it/s 0.6s
+                   all          9        171      0.706      0.651      0.695      0.468      0.734      0.672      0.713      0.428
+Speed: 0.3ms preprocess, 31.7ms inference, 0.0ms loss, 11.7ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\flood9\test_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\flood9\test_best\metrics.json
+flood9 {'metrics/precision(B)': 0.705575221764001, 'metrics/recall(B)': 0.6510814896015373, 'metrics/mAP50(B)': 0.6945347471243207, 'metrics/mAP50-95(B)': 0.46773929113245527, 'metrics/precision(M)': 0.7341040147502483, 'metrics/recall(M)': 0.6715943101143578, 'metrics/mAP50(M)': 0.7129052691782608, 'metrics/mAP50-95(M)': 0.4282293443318514, 'fitness': 0.8959686354643066}
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.0 ms, read: 2978.2±554.1 MB/s, size: 504.0 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\subsets\tif7\labels\test.cache... 7 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 7/7 2.4Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 1/2 1.9it/s 0.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 2/2 5.6it/s 0.4s
+                   all          7         36      0.577      0.529      0.613      0.368      0.577      0.529      0.545      0.318
+Speed: 0.6ms preprocess, 23.4ms inference, 0.0ms loss, 9.8ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\tif7\test_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\tif7\test_best\metrics.json
+tif7 {'metrics/precision(B)': 0.577439079633997, 'metrics/recall(B)': 0.5291558279307031, 'metrics/mAP50(B)': 0.6131150688531581, 'metrics/mAP50-95(B)': 0.3676385441346631, 'metrics/precision(M)': 0.577439079633997, 'metrics/recall(M)': 0.5291558279307031, 'metrics/mAP50(M)': 0.5454297978630048, 'metrics/mAP50-95(M)': 0.3182218044141241, 'fitness': 0.6858603485487873}
+Ultralytics 8.4.230  Python-3.13.14 torch-2.15.0+cpu CPU (AMD Ryzen 7 8845H w/ Radeon 780M Graphics)
+YOLO26n-seg summary (fused): 137 layers, 2,704,755 parameters, 0 gradients, 9.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.0±0.1 ms, read: 113.0±16.9 MB/s, size: 523.9 KB)
+
+[K[34m[1mval: [0mScanning D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\audit_tif\labels\test.cache... 11 images, 1 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 11/11 3.5Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 33% ━━━━──────── 1/3 1.9it/s 0.2s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 2/3 2.6it/s 0.4s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95)     Mask(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 4.9it/s 0.6s
+                   all         11         55      0.676      0.723      0.779      0.508      0.676      0.723      0.787      0.395
+Speed: 0.3ms preprocess, 25.5ms inference, 0.0ms loss, 8.8ms postprocess per image
+Results saved to [1mD:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\audit11\test_best[0m
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\reports\evaluation_4d1c202112cd\V3\audit11\test_best\metrics.json
+audit11 {'metrics/precision(B)': 0.6762081682927578, 'metrics/recall(B)': 0.7226080270511732, 'metrics/mAP50(B)': 0.7789888298757259, 'metrics/mAP50-95(B)': 0.508349417212118, 'metrics/precision(M)': 0.6762081682927578, 'metrics/recall(M)': 0.7226080270511732, 'metrics/mAP50(M)': 0.7866263681070909, 'metrics/mAP50-95(M)': 0.3948684572263499, 'fitness': 0.9032178744384679}

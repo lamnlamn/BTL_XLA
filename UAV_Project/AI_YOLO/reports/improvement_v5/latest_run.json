@@ -1,0 +1,20 @@
+{
+  "run": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\v5_02a100eff77e_9546815c_20261217_223309",
+  "data": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\sampling\\02a100eff77e_9546815c\\data.yaml",
+  "imgsz": 512,
+  "frozen_layers": 0,
+  "recipe": {
+    "lr": 0.0003,
+    "warmup_bias_lr": 0.0003,
+    "targets": [
+      "building",
+      "road",
+      "grass"
+    ],
+    "repetitions": [
+      "tif_lawn=8",
+      "tif_roads=4"
+    ],
+    "mosaic": 0.0
+  }
+}

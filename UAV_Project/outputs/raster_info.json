@@ -1,0 +1,20 @@
+{
+    "source_raster": "orthomosaic_cog.tif",
+    "width": 5598,
+    "height": 7239,
+    "crs": "EPSG:32617",
+    "transform": [
+        0.049997705903701006,
+        0.0,
+        274798.8369122051,
+        0.0,
+        -0.049997705782774335,
+        4603435.6113817105
+    ],
+    "tile_size": 640,
+    "overlap": 0.2,
+    "stride": 512,
+    "min_valid_ratio": 0.5,
+    "saved_tiles": 138,
+    "skipped_tiles": 16
+}

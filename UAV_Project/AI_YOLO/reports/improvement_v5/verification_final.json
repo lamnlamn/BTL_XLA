@@ -1,0 +1,12 @@
+{
+  "archive": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\delivery\\nguoi3_v5_20261217.zip",
+  "bytes": 144148577,
+  "sha256": "a113cd1225c4483fe9ec66aae6f5ae5797256d75d2d4dc08be1dc08e9440f226",
+  "verified_members": 820,
+  "pdf_pages_visually_reviewed": 5,
+  "model_sha256": "abe084b7ebab83ddb2e860dcad1eac337840d72768443979b8537077cdd7b68e",
+  "project_entry_links": "passed",
+  "cleanup_bytes": 800558132.0,
+  "accuracy_target_on_fixed_tests": "not fully met",
+  "road_grass_pixel_iou_vs_v4": "decreased"
+}

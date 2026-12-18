@@ -1,0 +1,31 @@
+{
+  "version": "368b4742b0d7",
+  "images": {
+    "train": 22,
+    "val": 4,
+    "test": 7
+  },
+  "polygons": {
+    "train": {
+      "building": 35,
+      "vehicle": 23,
+      "grass": 27,
+      "tree_crown": 132,
+      "road": 7
+    },
+    "val": {
+      "road": 4,
+      "grass": 7,
+      "building": 25,
+      "tree_crown": 14,
+      "vehicle": 1
+    },
+    "test": {
+      "road": 2,
+      "grass": 5,
+      "building": 3,
+      "vehicle": 10,
+      "tree_crown": 16
+    }
+  }
+}

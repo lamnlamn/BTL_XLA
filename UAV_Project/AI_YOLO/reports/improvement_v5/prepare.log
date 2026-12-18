@@ -1,0 +1,7 @@
+{"version": "dba4bbd472ac", "images": {"train": 186, "val": 12, "test": 16}, "polygons": {"train": {"building": 276, "vehicle": 307, "grass": 601, "tree_crown": 602, "road": 142}, "val": {"road": 17, "grass": 36, "building": 44, "tree_crown": 57, "vehicle": 11}, "test": {"building": 32, "vehicle": 47, "tree_crown": 74, "road": 10, "grass": 44}}}
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\dba4bbd472ac\data.yaml
+{"version": "43d183df828e", "images": {"train": 189, "val": 14, "test": 16}, "polygons": {"train": {"building": 276, "vehicle": 307, "grass": 603, "tree_crown": 605, "road": 142}, "val": {"road": 17, "grass": 38, "building": 44, "tree_crown": 61, "vehicle": 11}, "test": {"building": 32, "vehicle": 47, "tree_crown": 74, "road": 10, "grass": 44}}}
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\43d183df828e\data.yaml
+{"version": "43d183df828e", "images": {"train": 189, "val": 14, "test": 16}, "polygons": {"train": {"building": 276, "vehicle": 307, "grass": 603, "tree_crown": 605, "road": 142}, "val": {"road": 17, "grass": 38, "building": 44, "tree_crown": 61, "vehicle": 11}, "test": {"building": 32, "vehicle": 47, "tree_crown": 74, "road": 10, "grass": 44}}}
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\43d183df828e\data.yaml
+Final D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\dataset\segment\versions\43d183df828e\data.yaml

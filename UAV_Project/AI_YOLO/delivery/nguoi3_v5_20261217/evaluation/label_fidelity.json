@@ -1,0 +1,38 @@
+{
+  "building": {
+    "precision": 0.9919087438312376,
+    "recall": 0.9996623922788245,
+    "iou": 0.9915765764411572,
+    "other_foreground_pixels": 61493,
+    "polygon_pixels": 7648009
+  },
+  "vehicle": {
+    "precision": 0.9601067670862107,
+    "recall": 0.9978846009512347,
+    "iou": 0.9581566170838015,
+    "other_foreground_pixels": 14916,
+    "polygon_pixels": 373898
+  },
+  "tree_crown": {
+    "precision": 0.9890044962796574,
+    "recall": 0.9994667672630845,
+    "iou": 0.9884829223413287,
+    "other_foreground_pixels": 63165,
+    "polygon_pixels": 5823926
+  },
+  "road": {
+    "precision": 0.9916046124103858,
+    "recall": 0.7757819640480381,
+    "iou": 0.7707197746102444,
+    "other_foreground_pixels": 43283,
+    "polygon_pixels": 5155569
+  },
+  "grass": {
+    "precision": 0.9912534652627004,
+    "recall": 0.9987721496693409,
+    "iou": 0.9900469869134372,
+    "other_foreground_pixels": 138174,
+    "polygon_pixels": 16510653
+  },
+  "note": "Compared to original mask before reviewed road remapping. Semantic IDs are not instance IDs."
+}

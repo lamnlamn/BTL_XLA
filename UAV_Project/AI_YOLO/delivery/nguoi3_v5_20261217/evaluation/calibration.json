@@ -1,0 +1,1607 @@
+{
+  "class_thresholds": {
+    "building": 0.05,
+    "vehicle": 0.375,
+    "tree_crown": 0.125,
+    "road": 0.7,
+    "grass": 0.575
+  },
+  "validation_operating_points": {
+    "building": {
+      "confidence": 0.05,
+      "intersection": 418211,
+      "predicted": 506146,
+      "ground_truth": 492527,
+      "pixel_iou": 0.7204795490488611,
+      "precision": 0.8262655439339637,
+      "recall": 0.8491128405143271,
+      "validation_scope": "All 15 validation images"
+    },
+    "vehicle": {
+      "confidence": 0.375,
+      "intersection": 6032,
+      "predicted": 8447,
+      "ground_truth": 10048,
+      "pixel_iou": 0.48399261814972316,
+      "precision": 0.7140996803598911,
+      "recall": 0.6003184713375797,
+      "validation_scope": "All 15 validation images"
+    },
+    "tree_crown": {
+      "confidence": 0.125,
+      "intersection": 654069,
+      "predicted": 745196,
+      "ground_truth": 907448,
+      "pixel_iou": 0.6550023783892046,
+      "precision": 0.8777140510684437,
+      "recall": 0.7207784908887341,
+      "validation_scope": "All 15 validation images"
+    },
+    "road": {
+      "confidence": 0.7,
+      "intersection": 17131,
+      "predicted": 17283,
+      "ground_truth": 17824,
+      "pixel_iou": 0.9529928793947485,
+      "precision": 0.9912052305733958,
+      "recall": 0.9611198384201077,
+      "validation_scope": "TIF validation, 4 windows"
+    },
+    "grass": {
+      "confidence": 0.575,
+      "intersection": 111995,
+      "predicted": 139282,
+      "ground_truth": 137621,
+      "pixel_iou": 0.6791362456642491,
+      "precision": 0.8040881090162404,
+      "recall": 0.8137929531103538,
+      "validation_scope": "TIF validation, 4 windows"
+    }
+  },
+  "curves": {
+    "building": [
+      {
+        "confidence": 0.05,
+        "intersection": 418211,
+        "predicted": 506146,
+        "ground_truth": 492527,
+        "pixel_iou": 0.7204795490488611,
+        "precision": 0.8262655439339637,
+        "recall": 0.8491128405143271,
+        "validation_scope": "All 15 validation images"
+      },
+      {
+        "confidence": 0.075,
+        "intersection": 412520,
+        "predicted": 497588,
+        "ground_truth": 492527,
+        "pixel_iou": 0.7142028584042452,
+        "precision": 0.8290392855133162,
+        "recall": 0.8375581440205309
+      },
+      {
+        "confidence": 0.1,
+        "intersection": 388969,
+        "predicted": 472387,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6753578900763094,
+        "precision": 0.8234117365634532,
+        "recall": 0.7897414761018178
+      },
+      {
+        "confidence": 0.125,
+        "intersection": 388257,
+        "predicted": 471077,
+        "ground_truth": 492527,
+        "pixel_iou": 0.674822324614537,
+        "precision": 0.8241901005568092,
+        "recall": 0.7882958700741279
+      },
+      {
+        "confidence": 0.15,
+        "intersection": 388257,
+        "predicted": 471077,
+        "ground_truth": 492527,
+        "pixel_iou": 0.674822324614537,
+        "precision": 0.8241901005568092,
+        "recall": 0.7882958700741279
+      },
+      {
+        "confidence": 0.175,
+        "intersection": 388257,
+        "predicted": 470413,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6756020275525811,
+        "precision": 0.8253534659969006,
+        "recall": 0.7882958700741279
+      },
+      {
+        "confidence": 0.2,
+        "intersection": 387985,
+        "predicted": 469804,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6755248578383065,
+        "precision": 0.8258443946837405,
+        "recall": 0.7877436160860217
+      },
+      {
+        "confidence": 0.225,
+        "intersection": 378242,
+        "predicted": 445337,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6758883675052089,
+        "precision": 0.8493388153241254,
+        "recall": 0.7679619594458781
+      },
+      {
+        "confidence": 0.25,
+        "intersection": 370326,
+        "predicted": 429374,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6713973620994425,
+        "precision": 0.8624788645795973,
+        "recall": 0.751889744115551
+      },
+      {
+        "confidence": 0.275,
+        "intersection": 336080,
+        "predicted": 390880,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6140387738956784,
+        "precision": 0.8598035202619729,
+        "recall": 0.6823585305983225
+      },
+      {
+        "confidence": 0.3,
+        "intersection": 336080,
+        "predicted": 390880,
+        "ground_truth": 492527,
+        "pixel_iou": 0.6140387738956784,
+        "precision": 0.8598035202619729,
+        "recall": 0.6823585305983225
+      },
+      {
+        "confidence": 0.325,
+        "intersection": 322869,
+        "predicted": 375400,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5923571436434287,
+        "precision": 0.8600665956313266,
+        "recall": 0.6555356356098244
+      },
+      {
+        "confidence": 0.35,
+        "intersection": 322869,
+        "predicted": 375400,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5923571436434287,
+        "precision": 0.8600665956313266,
+        "recall": 0.6555356356098244
+      },
+      {
+        "confidence": 0.375,
+        "intersection": 319377,
+        "predicted": 368919,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5891814510698823,
+        "precision": 0.8657103591845364,
+        "recall": 0.6484456689684017
+      },
+      {
+        "confidence": 0.4,
+        "intersection": 309634,
+        "predicted": 353441,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5773156279482561,
+        "precision": 0.8760556924635229,
+        "recall": 0.6286640123282582
+      },
+      {
+        "confidence": 0.425,
+        "intersection": 288643,
+        "predicted": 330940,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5396971714059204,
+        "precision": 0.8721913337765154,
+        "recall": 0.5860450290034861
+      },
+      {
+        "confidence": 0.45,
+        "intersection": 288643,
+        "predicted": 330940,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5396971714059204,
+        "precision": 0.8721913337765154,
+        "recall": 0.5860450290034861
+      },
+      {
+        "confidence": 0.475,
+        "intersection": 280652,
+        "predicted": 320367,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5273014906752943,
+        "precision": 0.8760327998826346,
+        "recall": 0.5698205377573209
+      },
+      {
+        "confidence": 0.5,
+        "intersection": 275448,
+        "predicted": 308968,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5236186120251612,
+        "precision": 0.8915098003676756,
+        "recall": 0.5592546195437001
+      },
+      {
+        "confidence": 0.525,
+        "intersection": 275448,
+        "predicted": 308968,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5236186120251612,
+        "precision": 0.8915098003676756,
+        "recall": 0.5592546195437001
+      },
+      {
+        "confidence": 0.55,
+        "intersection": 269851,
+        "predicted": 303097,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5132462108172158,
+        "precision": 0.89031234225347,
+        "recall": 0.5478907755310877
+      },
+      {
+        "confidence": 0.575,
+        "intersection": 269851,
+        "predicted": 303097,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5132462108172158,
+        "precision": 0.89031234225347,
+        "recall": 0.5478907755310877
+      },
+      {
+        "confidence": 0.6,
+        "intersection": 269851,
+        "predicted": 303097,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5132462108172158,
+        "precision": 0.89031234225347,
+        "recall": 0.5478907755310877
+      },
+      {
+        "confidence": 0.625,
+        "intersection": 269851,
+        "predicted": 303097,
+        "ground_truth": 492527,
+        "pixel_iou": 0.5132462108172158,
+        "precision": 0.89031234225347,
+        "recall": 0.5478907755310877
+      },
+      {
+        "confidence": 0.65,
+        "intersection": 260297,
+        "predicted": 292641,
+        "ground_truth": 492527,
+        "pixel_iou": 0.4959256655444862,
+        "precision": 0.8894755006988084,
+        "recall": 0.528492854198856
+      },
+      {
+        "confidence": 0.675,
+        "intersection": 251411,
+        "predicted": 282152,
+        "ground_truth": 492527,
+        "pixel_iou": 0.48046316610226497,
+        "precision": 0.8910480875556438,
+        "recall": 0.510451203690356
+      },
+      {
+        "confidence": 0.7,
+        "intersection": 248304,
+        "predicted": 278227,
+        "ground_truth": 492527,
+        "pixel_iou": 0.47526844674131496,
+        "precision": 0.8924511280357406,
+        "recall": 0.504142920083569
+      },
+      {
+        "confidence": 0.725,
+        "intersection": 200446,
+        "predicted": 214720,
+        "ground_truth": 492527,
+        "pixel_iou": 0.39551224247781674,
+        "precision": 0.9335227272727272,
+        "recall": 0.40697464301449465
+      },
+      {
+        "confidence": 0.75,
+        "intersection": 177914,
+        "predicted": 190321,
+        "ground_truth": 492527,
+        "pixel_iou": 0.3523510003287558,
+        "precision": 0.9348101365587612,
+        "recall": 0.36122689720563544
+      },
+      {
+        "confidence": 0.775,
+        "intersection": 145817,
+        "predicted": 156477,
+        "ground_truth": 492527,
+        "pixel_iou": 0.28978689831017096,
+        "precision": 0.9318749720406194,
+        "recall": 0.2960588962635551
+      },
+      {
+        "confidence": 0.8,
+        "intersection": 126689,
+        "predicted": 135697,
+        "ground_truth": 492527,
+        "pixel_iou": 0.25260251029339925,
+        "precision": 0.9336168080355498,
+        "recall": 0.2572224466882019
+      },
+      {
+        "confidence": 0.825,
+        "intersection": 94608,
+        "predicted": 101853,
+        "ground_truth": 492527,
+        "pixel_iou": 0.1893023218587676,
+        "precision": 0.9288680745780684,
+        "recall": 0.19208693127483367
+      },
+      {
+        "confidence": 0.85,
+        "intersection": 11178,
+        "predicted": 11363,
+        "ground_truth": 492527,
+        "pixel_iou": 0.022686681063176867,
+        "precision": 0.983719088268943,
+        "recall": 0.02269520249651288
+      }
+    ],
+    "vehicle": [
+      {
+        "confidence": 0.05,
+        "intersection": 9077,
+        "predicted": 28036,
+        "ground_truth": 10048,
+        "pixel_iou": 0.31292446650808425,
+        "precision": 0.32376230560707664,
+        "recall": 0.9033638535031847
+      },
+      {
+        "confidence": 0.075,
+        "intersection": 9077,
+        "predicted": 24420,
+        "ground_truth": 10048,
+        "pixel_iou": 0.35748887401047613,
+        "precision": 0.3717035217035217,
+        "recall": 0.9033638535031847
+      },
+      {
+        "confidence": 0.1,
+        "intersection": 7533,
+        "predicted": 17951,
+        "ground_truth": 10048,
+        "pixel_iou": 0.36807387862796836,
+        "precision": 0.4196423597571166,
+        "recall": 0.7497014331210191
+      },
+      {
+        "confidence": 0.125,
+        "intersection": 7533,
+        "predicted": 17564,
+        "ground_truth": 10048,
+        "pixel_iou": 0.37516808606006274,
+        "precision": 0.42888863584604875,
+        "recall": 0.7497014331210191
+      },
+      {
+        "confidence": 0.15,
+        "intersection": 7533,
+        "predicted": 17326,
+        "ground_truth": 10048,
+        "pixel_iou": 0.3796683634897435,
+        "precision": 0.4347800992727692,
+        "recall": 0.7497014331210191
+      },
+      {
+        "confidence": 0.175,
+        "intersection": 6465,
+        "predicted": 15205,
+        "ground_truth": 10048,
+        "pixel_iou": 0.34410261869278264,
+        "precision": 0.42518908253863863,
+        "recall": 0.6434116242038217
+      },
+      {
+        "confidence": 0.2,
+        "intersection": 6465,
+        "predicted": 15205,
+        "ground_truth": 10048,
+        "pixel_iou": 0.34410261869278264,
+        "precision": 0.42518908253863863,
+        "recall": 0.6434116242038217
+      },
+      {
+        "confidence": 0.225,
+        "intersection": 6465,
+        "predicted": 11653,
+        "ground_truth": 10048,
+        "pixel_iou": 0.42432396954581253,
+        "precision": 0.5547927572298978,
+        "recall": 0.6434116242038217
+      },
+      {
+        "confidence": 0.25,
+        "intersection": 6032,
+        "predicted": 10003,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43027320065625224,
+        "precision": 0.6030190942717185,
+        "recall": 0.6003184713375797
+      },
+      {
+        "confidence": 0.275,
+        "intersection": 6032,
+        "predicted": 10003,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43027320065625224,
+        "precision": 0.6030190942717185,
+        "recall": 0.6003184713375797
+      },
+      {
+        "confidence": 0.3,
+        "intersection": 6032,
+        "predicted": 10003,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43027320065625224,
+        "precision": 0.6030190942717185,
+        "recall": 0.6003184713375797
+      },
+      {
+        "confidence": 0.325,
+        "intersection": 6032,
+        "predicted": 9615,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425207248184286,
+        "precision": 0.6273530941237649,
+        "recall": 0.6003184713375797
+      },
+      {
+        "confidence": 0.35,
+        "intersection": 6032,
+        "predicted": 9615,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425207248184286,
+        "precision": 0.6273530941237649,
+        "recall": 0.6003184713375797
+      },
+      {
+        "confidence": 0.375,
+        "intersection": 6032,
+        "predicted": 8447,
+        "ground_truth": 10048,
+        "pixel_iou": 0.48399261814972316,
+        "precision": 0.7140996803598911,
+        "recall": 0.6003184713375797,
+        "validation_scope": "All 15 validation images"
+      },
+      {
+        "confidence": 0.4,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.425,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.45,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.475,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.5,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.525,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.55,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.575,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.6,
+        "intersection": 5497,
+        "predicted": 7869,
+        "ground_truth": 10048,
+        "pixel_iou": 0.4425925925925926,
+        "precision": 0.6985639852586097,
+        "recall": 0.5470740445859873
+      },
+      {
+        "confidence": 0.625,
+        "intersection": 5150,
+        "predicted": 7021,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43208322845876335,
+        "precision": 0.7335137444808432,
+        "recall": 0.5125398089171974
+      },
+      {
+        "confidence": 0.65,
+        "intersection": 5150,
+        "predicted": 7021,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43208322845876335,
+        "precision": 0.7335137444808432,
+        "recall": 0.5125398089171974
+      },
+      {
+        "confidence": 0.675,
+        "intersection": 5150,
+        "predicted": 7021,
+        "ground_truth": 10048,
+        "pixel_iou": 0.43208322845876335,
+        "precision": 0.7335137444808432,
+        "recall": 0.5125398089171974
+      },
+      {
+        "confidence": 0.7,
+        "intersection": 5150,
+        "predicted": 6229,
+        "ground_truth": 10048,
+        "pixel_iou": 0.46283814145771546,
+        "precision": 0.8267779739926152,
+        "recall": 0.5125398089171974
+      },
+      {
+        "confidence": 0.725,
+        "intersection": 4340,
+        "predicted": 5325,
+        "ground_truth": 10048,
+        "pixel_iou": 0.3933653584700444,
+        "precision": 0.8150234741784037,
+        "recall": 0.43192675159235666
+      },
+      {
+        "confidence": 0.75,
+        "intersection": 4340,
+        "predicted": 5325,
+        "ground_truth": 10048,
+        "pixel_iou": 0.3933653584700444,
+        "precision": 0.8150234741784037,
+        "recall": 0.43192675159235666
+      },
+      {
+        "confidence": 0.775,
+        "intersection": 4340,
+        "predicted": 5325,
+        "ground_truth": 10048,
+        "pixel_iou": 0.3933653584700444,
+        "precision": 0.8150234741784037,
+        "recall": 0.43192675159235666
+      },
+      {
+        "confidence": 0.8,
+        "intersection": 2943,
+        "predicted": 3085,
+        "ground_truth": 10048,
+        "pixel_iou": 0.2888125613346418,
+        "precision": 0.9539708265802269,
+        "recall": 0.29289410828025475
+      },
+      {
+        "confidence": 0.825,
+        "intersection": 767,
+        "predicted": 789,
+        "ground_truth": 10048,
+        "pixel_iou": 0.07616683217477656,
+        "precision": 0.9721166032953105,
+        "recall": 0.07633359872611464
+      },
+      {
+        "confidence": 0.85,
+        "intersection": 767,
+        "predicted": 789,
+        "ground_truth": 10048,
+        "pixel_iou": 0.07616683217477656,
+        "precision": 0.9721166032953105,
+        "recall": 0.07633359872611464
+      }
+    ],
+    "tree_crown": [
+      {
+        "confidence": 0.05,
+        "intersection": 698164,
+        "predicted": 892980,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6333909117960852,
+        "precision": 0.781836099352729,
+        "recall": 0.7693708069222699
+      },
+      {
+        "confidence": 0.075,
+        "intersection": 685706,
+        "predicted": 842543,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6442879491865431,
+        "precision": 0.8138528241288575,
+        "recall": 0.7556421965776552
+      },
+      {
+        "confidence": 0.1,
+        "intersection": 675120,
+        "predicted": 824210,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6389926344343507,
+        "precision": 0.819111634170903,
+        "recall": 0.7439765143567455
+      },
+      {
+        "confidence": 0.125,
+        "intersection": 654069,
+        "predicted": 745196,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6550023783892046,
+        "precision": 0.8777140510684437,
+        "recall": 0.7207784908887341,
+        "validation_scope": "All 15 validation images"
+      },
+      {
+        "confidence": 0.15,
+        "intersection": 601339,
+        "predicted": 681725,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6087449915674091,
+        "precision": 0.8820844182038212,
+        "recall": 0.6626704780880006
+      },
+      {
+        "confidence": 0.175,
+        "intersection": 601242,
+        "predicted": 677450,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6112319754060362,
+        "precision": 0.8875075651339582,
+        "recall": 0.6625635849106505
+      },
+      {
+        "confidence": 0.2,
+        "intersection": 592156,
+        "predicted": 665094,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6040029131382945,
+        "precision": 0.890334298610422,
+        "recall": 0.6525508899683508
+      },
+      {
+        "confidence": 0.225,
+        "intersection": 588927,
+        "predicted": 658578,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6027301225362015,
+        "precision": 0.894240317775571,
+        "recall": 0.6489925593532632
+      },
+      {
+        "confidence": 0.25,
+        "intersection": 586607,
+        "predicted": 653058,
+        "ground_truth": 907448,
+        "pixel_iou": 0.6023283728600194,
+        "precision": 0.898246403841619,
+        "recall": 0.6464359390290132
+      },
+      {
+        "confidence": 0.275,
+        "intersection": 577415,
+        "predicted": 639575,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5955138571463932,
+        "precision": 0.902810460071141,
+        "recall": 0.6363064329856918
+      },
+      {
+        "confidence": 0.3,
+        "intersection": 576286,
+        "predicted": 636338,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5956444444444444,
+        "precision": 0.9056287696161474,
+        "recall": 0.635062284560658
+      },
+      {
+        "confidence": 0.325,
+        "intersection": 570213,
+        "predicted": 629942,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5895642679674972,
+        "precision": 0.9051833343387169,
+        "recall": 0.6283698900653261
+      },
+      {
+        "confidence": 0.35,
+        "intersection": 570213,
+        "predicted": 629942,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5895642679674972,
+        "precision": 0.9051833343387169,
+        "recall": 0.6283698900653261
+      },
+      {
+        "confidence": 0.375,
+        "intersection": 568451,
+        "predicted": 625044,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5896543819194412,
+        "precision": 0.9094575741867772,
+        "recall": 0.626428181008719
+      },
+      {
+        "confidence": 0.4,
+        "intersection": 543135,
+        "predicted": 594172,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5666598851312227,
+        "precision": 0.9141039968224689,
+        "recall": 0.5985301637118601
+      },
+      {
+        "confidence": 0.425,
+        "intersection": 516470,
+        "predicted": 561330,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5423350428642834,
+        "precision": 0.9200826608234015,
+        "recall": 0.5691455598557713
+      },
+      {
+        "confidence": 0.45,
+        "intersection": 513861,
+        "predicted": 558610,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5396582849977473,
+        "precision": 0.9198922325056837,
+        "recall": 0.5662704639825092
+      },
+      {
+        "confidence": 0.475,
+        "intersection": 513861,
+        "predicted": 558610,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5396582849977473,
+        "precision": 0.9198922325056837,
+        "recall": 0.5662704639825092
+      },
+      {
+        "confidence": 0.5,
+        "intersection": 507597,
+        "predicted": 549753,
+        "ground_truth": 907448,
+        "pixel_iou": 0.5345354484606215,
+        "precision": 0.9233182902139688,
+        "recall": 0.5593675891070342
+      },
+      {
+        "confidence": 0.525,
+        "intersection": 451251,
+        "predicted": 488704,
+        "ground_truth": 907448,
+        "pixel_iou": 0.4775643162617036,
+        "precision": 0.9233626080408591,
+        "recall": 0.4972747749733318
+      },
+      {
+        "confidence": 0.55,
+        "intersection": 438696,
+        "predicted": 476149,
+        "ground_truth": 907448,
+        "pixel_iou": 0.46427720999342786,
+        "precision": 0.921341848875037,
+        "recall": 0.4834392714513669
+      },
+      {
+        "confidence": 0.575,
+        "intersection": 436128,
+        "predicted": 468580,
+        "ground_truth": 907448,
+        "pixel_iou": 0.46401532077880625,
+        "precision": 0.9307439498057962,
+        "recall": 0.4806093572303868
+      },
+      {
+        "confidence": 0.6,
+        "intersection": 432992,
+        "predicted": 464748,
+        "ground_truth": 907448,
+        "pixel_iou": 0.46102018304862413,
+        "precision": 0.9316704966992865,
+        "recall": 0.477153511826573
+      },
+      {
+        "confidence": 0.625,
+        "intersection": 418977,
+        "predicted": 449773,
+        "ground_truth": 907448,
+        "pixel_iou": 0.4465544144167189,
+        "precision": 0.9315299050854542,
+        "recall": 0.46170910068676113
+      },
+      {
+        "confidence": 0.65,
+        "intersection": 405447,
+        "predicted": 435200,
+        "ground_truth": 907448,
+        "pixel_iou": 0.43261477527232683,
+        "precision": 0.9316337316176471,
+        "recall": 0.4467991554336998
+      },
+      {
+        "confidence": 0.675,
+        "intersection": 402226,
+        "predicted": 427524,
+        "ground_truth": 907448,
+        "pixel_iou": 0.43122779406183465,
+        "precision": 0.9408267138219141,
+        "recall": 0.4432496407507648
+      },
+      {
+        "confidence": 0.7,
+        "intersection": 392019,
+        "predicted": 415016,
+        "ground_truth": 907448,
+        "pixel_iou": 0.4213242050846638,
+        "precision": 0.9445876785473332,
+        "recall": 0.4320016133155839
+      },
+      {
+        "confidence": 0.725,
+        "intersection": 351612,
+        "predicted": 367950,
+        "ground_truth": 907448,
+        "pixel_iou": 0.380620619927126,
+        "precision": 0.9555972278842234,
+        "recall": 0.3874734420043903
+      },
+      {
+        "confidence": 0.75,
+        "intersection": 315594,
+        "predicted": 331400,
+        "ground_truth": 907448,
+        "pixel_iou": 0.34182792600952716,
+        "precision": 0.9523053711526855,
+        "recall": 0.3477819114704093
+      },
+      {
+        "confidence": 0.775,
+        "intersection": 315594,
+        "predicted": 331400,
+        "ground_truth": 907448,
+        "pixel_iou": 0.34182792600952716,
+        "precision": 0.9523053711526855,
+        "recall": 0.3477819114704093
+      },
+      {
+        "confidence": 0.8,
+        "intersection": 301168,
+        "predicted": 316494,
+        "ground_truth": 907448,
+        "pixel_iou": 0.326372437888367,
+        "precision": 0.9515757012771174,
+        "recall": 0.33188458181625835
+      },
+      {
+        "confidence": 0.825,
+        "intersection": 108054,
+        "predicted": 111000,
+        "ground_truth": 907448,
+        "pixel_iou": 0.11868927079923637,
+        "precision": 0.9734594594594594,
+        "recall": 0.11907459160194303
+      },
+      {
+        "confidence": 0.85,
+        "intersection": 108054,
+        "predicted": 111000,
+        "ground_truth": 907448,
+        "pixel_iou": 0.11868927079923637,
+        "precision": 0.9734594594594594,
+        "recall": 0.11907459160194303
+      }
+    ],
+    "road": [
+      {
+        "confidence": 0.05,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.075,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.1,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.125,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.15,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.175,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.2,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.225,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.25,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.275,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.3,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.325,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.35,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.375,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.4,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.425,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.45,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.475,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.5,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.525,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.55,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.575,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.6,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.625,
+        "intersection": 17739,
+        "predicted": 21565,
+        "ground_truth": 17824,
+        "pixel_iou": 0.8193533487297922,
+        "precision": 0.8225828889404128,
+        "recall": 0.9952311490125674
+      },
+      {
+        "confidence": 0.65,
+        "intersection": 17131,
+        "predicted": 17283,
+        "ground_truth": 17824,
+        "pixel_iou": 0.9529928793947485,
+        "precision": 0.9912052305733958,
+        "recall": 0.9611198384201077
+      },
+      {
+        "confidence": 0.675,
+        "intersection": 17131,
+        "predicted": 17283,
+        "ground_truth": 17824,
+        "pixel_iou": 0.9529928793947485,
+        "precision": 0.9912052305733958,
+        "recall": 0.9611198384201077
+      },
+      {
+        "confidence": 0.7,
+        "intersection": 17131,
+        "predicted": 17283,
+        "ground_truth": 17824,
+        "pixel_iou": 0.9529928793947485,
+        "precision": 0.9912052305733958,
+        "recall": 0.9611198384201077,
+        "validation_scope": "TIF validation, 4 windows"
+      },
+      {
+        "confidence": 0.725,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "confidence": 0.75,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "confidence": 0.775,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "confidence": 0.8,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "confidence": 0.825,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      {
+        "confidence": 0.85,
+        "intersection": 0,
+        "predicted": 0,
+        "ground_truth": 17824,
+        "pixel_iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    ],
+    "grass": [
+      {
+        "confidence": 0.05,
+        "intersection": 137253,
+        "predicted": 504318,
+        "ground_truth": 137621,
+        "pixel_iou": 0.27195721696262626,
+        "precision": 0.27215566368838706,
+        "recall": 0.9973259894928826
+      },
+      {
+        "confidence": 0.075,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.1,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.125,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.15,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.175,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.2,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.225,
+        "intersection": 136937,
+        "predicted": 449602,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3041111649040832,
+        "precision": 0.30457382307018205,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.25,
+        "intersection": 136937,
+        "predicted": 293392,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4656517362858581,
+        "precision": 0.46673733435131154,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.275,
+        "intersection": 136937,
+        "predicted": 274158,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4982389882186856,
+        "precision": 0.4994820504964291,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.3,
+        "intersection": 136937,
+        "predicted": 274158,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4982389882186856,
+        "precision": 0.4994820504964291,
+        "recall": 0.9950298282965536
+      },
+      {
+        "confidence": 0.325,
+        "intersection": 111995,
+        "predicted": 230132,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4378944158149501,
+        "precision": 0.4866554846783585,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.35,
+        "intersection": 111995,
+        "predicted": 230132,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4378944158149501,
+        "precision": 0.4866554846783585,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.375,
+        "intersection": 111995,
+        "predicted": 230132,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4378944158149501,
+        "precision": 0.4866554846783585,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.4,
+        "intersection": 111995,
+        "predicted": 230132,
+        "ground_truth": 137621,
+        "pixel_iou": 0.4378944158149501,
+        "precision": 0.4866554846783585,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.425,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.45,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.475,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.5,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.525,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.55,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538
+      },
+      {
+        "confidence": 0.575,
+        "intersection": 111995,
+        "predicted": 139282,
+        "ground_truth": 137621,
+        "pixel_iou": 0.6791362456642491,
+        "precision": 0.8040881090162404,
+        "recall": 0.8137929531103538,
+        "validation_scope": "TIF validation, 4 windows"
+      },
+      {
+        "confidence": 0.6,
+        "intersection": 52102,
+        "predicted": 75380,
+        "ground_truth": 137621,
+        "pixel_iou": 0.323818047346472,
+        "precision": 0.6911912974263731,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.625,
+        "intersection": 52102,
+        "predicted": 75380,
+        "ground_truth": 137621,
+        "pixel_iou": 0.323818047346472,
+        "precision": 0.6911912974263731,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.65,
+        "intersection": 52102,
+        "predicted": 75380,
+        "ground_truth": 137621,
+        "pixel_iou": 0.323818047346472,
+        "precision": 0.6911912974263731,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.675,
+        "intersection": 52102,
+        "predicted": 75380,
+        "ground_truth": 137621,
+        "pixel_iou": 0.323818047346472,
+        "precision": 0.6911912974263731,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.7,
+        "intersection": 52102,
+        "predicted": 75297,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3239851756044175,
+        "precision": 0.6919531986666135,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.725,
+        "intersection": 52102,
+        "predicted": 75297,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3239851756044175,
+        "precision": 0.6919531986666135,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.75,
+        "intersection": 52102,
+        "predicted": 75297,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3239851756044175,
+        "precision": 0.6919531986666135,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.775,
+        "intersection": 52102,
+        "predicted": 75297,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3239851756044175,
+        "precision": 0.6919531986666135,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.8,
+        "intersection": 52102,
+        "predicted": 75297,
+        "ground_truth": 137621,
+        "pixel_iou": 0.3239851756044175,
+        "precision": 0.6919531986666135,
+        "recall": 0.37859047674410157
+      },
+      {
+        "confidence": 0.825,
+        "intersection": 43226,
+        "predicted": 52375,
+        "ground_truth": 137621,
+        "pixel_iou": 0.29451522790761053,
+        "precision": 0.8253174224343676,
+        "recall": 0.3140945059256945
+      },
+      {
+        "confidence": 0.85,
+        "intersection": 36826,
+        "predicted": 45975,
+        "ground_truth": 137621,
+        "pixel_iou": 0.2509095864277441,
+        "precision": 0.8010005437737902,
+        "recall": 0.26758997536713147
+      }
+    ]
+  },
+  "validation_images": 15,
+  "dataset": "02a100eff77e",
+  "weights_sha256": "abe084b7ebab83ddb2e860dcad1eac337840d72768443979b8537077cdd7b68e",
+  "context_validation_images": 4,
+  "method": "Per-class pixel IoU, confidence grid 0.05 through 0.85 in 0.025 increments. Road/grass use the four TIF validation windows, including negative scrub, to match the target surface definition. Other classes use all 15 validation images. TIF pixels use the same 640px overlapping context windows as deployment. Union of masks per class. No test labels. AP scoring unchanged.",
+  "object_f1_thresholds": {
+    "building": 0.086086,
+    "vehicle": 0.620621,
+    "tree_crown": 0.257257,
+    "road": 0.145145,
+    "grass": 0.172172
+  },
+  "object_f1_operating_points": {
+    "building": {
+      "confidence": 0.086086,
+      "precision": 0.7603105085373588,
+      "recall": 0.7272727272727273,
+      "f1": 0.7434247493612822
+    },
+    "vehicle": {
+      "confidence": 0.620621,
+      "precision": 0.7771669558122105,
+      "recall": 0.6363636363636364,
+      "f1": 0.6997525102036012
+    },
+    "tree_crown": {
+      "confidence": 0.257257,
+      "precision": 0.6051888439366035,
+      "recall": 0.5081967213114754,
+      "f1": 0.5524680683179797
+    },
+    "road": {
+      "confidence": 0.145145,
+      "precision": 0.7499744925964984,
+      "recall": 0.4999376485692184,
+      "f1": 0.599946943416202
+    },
+    "grass": {
+      "confidence": 0.172172,
+      "precision": 0.6986917723076552,
+      "recall": 0.5121951219512195,
+      "f1": 0.5910816596003641
+    }
+  }
+}

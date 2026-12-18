@@ -1,0 +1,8 @@
+# Keep byte-exact dataset snapshots and recorded SHA-256 checksums across platforms.
+* -text
+
+# Binary model weights, raster inputs and archives are transferred with Git LFS.
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.tif filter=lfs diff=lfs merge=lfs -text
+*.tiff filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text

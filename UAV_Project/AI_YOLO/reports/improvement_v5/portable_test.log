@@ -1,0 +1,20 @@
+{"version": "7a274b0a6624", "images": {"test": 1, "train": 1, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {"tree_crown": 1}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmp5kl2ktqt\dataset\versions\7a274b0a6624\data.yaml
+..{"version": "d77af02998b3", "images": {"train": 1, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmpzu5cvjc8\dataset\versions\d77af02998b3\data.yaml
+{"version": "d77af02998b3", "images": {"train": 1, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmpzu5cvjc8\dataset\versions\d77af02998b3\data.yaml
+{"version": "14c501d73e63", "images": {"train": 2, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 2}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmpzu5cvjc8\dataset\versions\14c501d73e63\data.yaml
+{"version": "14c501d73e63", "images": {"train": 2, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 2}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmpzu5cvjc8\dataset\versions\14c501d73e63\data.yaml
+..{"version": "f3388de8e737", "images": {"train": 1, "val": 1}, "polygons": {"train": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "val": {"building": 1, "vehicle": 1, "tree_crown": 1, "road": 1, "grass": 1}, "test": {}}}
+C:\Users\Lenovo\AppData\Local\Temp\tmp1_2lhtea\dataset\versions\f3388de8e737\data.yaml
+D:\Nam3\Xử lý ảnh\BTL\UAV_Project\AI_YOLO\delivery\nguoi3_v5_20261217\AI_YOLO\scripts\segment\sampling.py:12: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmp1_2lhtea\\dataset\\versions\\f3388de8e737\\manifest.csv' mode='r' encoding='utf-8-sig'>
+  rows=list(csv.DictReader((data.parent/"manifest.csv").open(encoding="utf-8-sig")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...
+----------------------------------------------------------------------
+Ran 7 tests in 1.304s
+
+OK

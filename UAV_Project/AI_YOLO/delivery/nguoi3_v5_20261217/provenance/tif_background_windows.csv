@@ -1,0 +1,8 @@
+name,split,x,y,width,height,review
+bare_tilled,train,400,1600,260,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+private_path,train,4000,1600,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+scrub_east,train,3600,3200,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+scrub_south,train,3600,5200,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+scrub_west,train,2000,6000,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+scrub_end,train,3600,6000,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.
+scrub_val,val,2800,6000,640,640,Reviewed as background. Narrow grass definition excludes wild scrub. Private path excluded from road.

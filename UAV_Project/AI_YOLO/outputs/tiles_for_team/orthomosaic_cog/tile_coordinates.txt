@@ -1,0 +1,2322 @@
+Source raster: orthomosaic_cog.tif
+Raster width: 5598
+Raster height: 7239
+CRS: EPSG:32617
+Raster transform: | 0.05, 0.00, 274798.84|
+| 0.00,-0.05, 4603435.61|
+| 0.00, 0.00, 1.00|
+Tile size: 640
+Overlap: 0.2
+Stride: 512
+Total tiles: 165
+========================================
+Tile: tile_x00000_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 0
+Left: 274798.83691221
+Bottom: 4603403.61285001
+Right: 274830.83544398
+Top: 4603435.61138171
+Center X: 274814.83617809
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 0
+Left: 274824.43573763
+Bottom: 4603403.61285001
+Right: 274856.43426941
+Top: 4603435.61138171
+Center X: 274840.43500352
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 0
+Left: 274850.03456305
+Bottom: 4603403.61285001
+Right: 274882.03309483
+Top: 4603435.61138171
+Center X: 274866.03382894
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 0
+Left: 274875.63338847
+Bottom: 4603403.61285001
+Right: 274907.63192025
+Top: 4603435.61138171
+Center X: 274891.63265436
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 0
+Left: 274901.23221390
+Bottom: 4603403.61285001
+Right: 274933.23074567
+Top: 4603435.61138171
+Center X: 274917.23147979
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 0
+Left: 274926.83103932
+Bottom: 4603403.61285001
+Right: 274958.82957110
+Top: 4603435.61138171
+Center X: 274942.83030521
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 0
+Left: 274952.42986474
+Bottom: 4603403.61285001
+Right: 274984.42839652
+Top: 4603435.61138171
+Center X: 274968.42913063
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 0
+Left: 274978.02869016
+Bottom: 4603403.61285001
+Right: 275010.02722194
+Top: 4603435.61138171
+Center X: 274994.02795605
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 0
+Left: 275003.62751559
+Bottom: 4603403.61285001
+Right: 275035.62604737
+Top: 4603435.61138171
+Center X: 275019.62678148
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y00000.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 0
+Left: 275029.22634101
+Bottom: 4603403.61285001
+Right: 275061.22487279
+Top: 4603435.61138171
+Center X: 275045.22560690
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y00000.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 0
+Left: 275054.82516643
+Bottom: 4603403.61285001
+Right: 275078.72406985
+Top: 4603435.61138171
+Center X: 275066.77461814
+Center Y: 4603419.61211586
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 512
+Left: 274798.83691221
+Bottom: 4603378.01402465
+Right: 274830.83544398
+Top: 4603410.01255635
+Center X: 274814.83617809
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 512
+Left: 274824.43573763
+Bottom: 4603378.01402465
+Right: 274856.43426941
+Top: 4603410.01255635
+Center X: 274840.43500352
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 512
+Left: 274850.03456305
+Bottom: 4603378.01402465
+Right: 274882.03309483
+Top: 4603410.01255635
+Center X: 274866.03382894
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 512
+Left: 274875.63338847
+Bottom: 4603378.01402465
+Right: 274907.63192025
+Top: 4603410.01255635
+Center X: 274891.63265436
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 512
+Left: 274901.23221390
+Bottom: 4603378.01402465
+Right: 274933.23074567
+Top: 4603410.01255635
+Center X: 274917.23147979
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 512
+Left: 274926.83103932
+Bottom: 4603378.01402465
+Right: 274958.82957110
+Top: 4603410.01255635
+Center X: 274942.83030521
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 512
+Left: 274952.42986474
+Bottom: 4603378.01402465
+Right: 274984.42839652
+Top: 4603410.01255635
+Center X: 274968.42913063
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 512
+Left: 274978.02869016
+Bottom: 4603378.01402465
+Right: 275010.02722194
+Top: 4603410.01255635
+Center X: 274994.02795605
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 512
+Left: 275003.62751559
+Bottom: 4603378.01402465
+Right: 275035.62604737
+Top: 4603410.01255635
+Center X: 275019.62678148
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y00512.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 512
+Left: 275029.22634101
+Bottom: 4603378.01402465
+Right: 275061.22487279
+Top: 4603410.01255635
+Center X: 275045.22560690
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y00512.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 512
+Left: 275054.82516643
+Bottom: 4603378.01402465
+Right: 275078.72406985
+Top: 4603410.01255635
+Center X: 275066.77461814
+Center Y: 4603394.01329050
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 1024
+Left: 274798.83691221
+Bottom: 4603352.41519929
+Right: 274830.83544398
+Top: 4603384.41373099
+Center X: 274814.83617809
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 1024
+Left: 274824.43573763
+Bottom: 4603352.41519929
+Right: 274856.43426941
+Top: 4603384.41373099
+Center X: 274840.43500352
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 1024
+Left: 274850.03456305
+Bottom: 4603352.41519929
+Right: 274882.03309483
+Top: 4603384.41373099
+Center X: 274866.03382894
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 1024
+Left: 274875.63338847
+Bottom: 4603352.41519929
+Right: 274907.63192025
+Top: 4603384.41373099
+Center X: 274891.63265436
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 1024
+Left: 274901.23221390
+Bottom: 4603352.41519929
+Right: 274933.23074567
+Top: 4603384.41373099
+Center X: 274917.23147979
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 1024
+Left: 274926.83103932
+Bottom: 4603352.41519929
+Right: 274958.82957110
+Top: 4603384.41373099
+Center X: 274942.83030521
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 1024
+Left: 274952.42986474
+Bottom: 4603352.41519929
+Right: 274984.42839652
+Top: 4603384.41373099
+Center X: 274968.42913063
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 1024
+Left: 274978.02869016
+Bottom: 4603352.41519929
+Right: 275010.02722194
+Top: 4603384.41373099
+Center X: 274994.02795605
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 1024
+Left: 275003.62751559
+Bottom: 4603352.41519929
+Right: 275035.62604737
+Top: 4603384.41373099
+Center X: 275019.62678148
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y01024.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 1024
+Left: 275029.22634101
+Bottom: 4603352.41519929
+Right: 275061.22487279
+Top: 4603384.41373099
+Center X: 275045.22560690
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y01024.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 1024
+Left: 275054.82516643
+Bottom: 4603352.41519929
+Right: 275078.72406985
+Top: 4603384.41373099
+Center X: 275066.77461814
+Center Y: 4603368.41446514
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 1536
+Left: 274798.83691221
+Bottom: 4603326.81637393
+Right: 274830.83544398
+Top: 4603358.81490563
+Center X: 274814.83617809
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 1536
+Left: 274824.43573763
+Bottom: 4603326.81637393
+Right: 274856.43426941
+Top: 4603358.81490563
+Center X: 274840.43500352
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 1536
+Left: 274850.03456305
+Bottom: 4603326.81637393
+Right: 274882.03309483
+Top: 4603358.81490563
+Center X: 274866.03382894
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 1536
+Left: 274875.63338847
+Bottom: 4603326.81637393
+Right: 274907.63192025
+Top: 4603358.81490563
+Center X: 274891.63265436
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 1536
+Left: 274901.23221390
+Bottom: 4603326.81637393
+Right: 274933.23074567
+Top: 4603358.81490563
+Center X: 274917.23147979
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 1536
+Left: 274926.83103932
+Bottom: 4603326.81637393
+Right: 274958.82957110
+Top: 4603358.81490563
+Center X: 274942.83030521
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 1536
+Left: 274952.42986474
+Bottom: 4603326.81637393
+Right: 274984.42839652
+Top: 4603358.81490563
+Center X: 274968.42913063
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 1536
+Left: 274978.02869016
+Bottom: 4603326.81637393
+Right: 275010.02722194
+Top: 4603358.81490563
+Center X: 274994.02795605
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 1536
+Left: 275003.62751559
+Bottom: 4603326.81637393
+Right: 275035.62604737
+Top: 4603358.81490563
+Center X: 275019.62678148
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y01536.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 1536
+Left: 275029.22634101
+Bottom: 4603326.81637393
+Right: 275061.22487279
+Top: 4603358.81490563
+Center X: 275045.22560690
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y01536.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 1536
+Left: 275054.82516643
+Bottom: 4603326.81637393
+Right: 275078.72406985
+Top: 4603358.81490563
+Center X: 275066.77461814
+Center Y: 4603342.81563978
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 2048
+Left: 274798.83691221
+Bottom: 4603301.21754857
+Right: 274830.83544398
+Top: 4603333.21608027
+Center X: 274814.83617809
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 2048
+Left: 274824.43573763
+Bottom: 4603301.21754857
+Right: 274856.43426941
+Top: 4603333.21608027
+Center X: 274840.43500352
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 2048
+Left: 274850.03456305
+Bottom: 4603301.21754857
+Right: 274882.03309483
+Top: 4603333.21608027
+Center X: 274866.03382894
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 2048
+Left: 274875.63338847
+Bottom: 4603301.21754857
+Right: 274907.63192025
+Top: 4603333.21608027
+Center X: 274891.63265436
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 2048
+Left: 274901.23221390
+Bottom: 4603301.21754857
+Right: 274933.23074567
+Top: 4603333.21608027
+Center X: 274917.23147979
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 2048
+Left: 274926.83103932
+Bottom: 4603301.21754857
+Right: 274958.82957110
+Top: 4603333.21608027
+Center X: 274942.83030521
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 2048
+Left: 274952.42986474
+Bottom: 4603301.21754857
+Right: 274984.42839652
+Top: 4603333.21608027
+Center X: 274968.42913063
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 2048
+Left: 274978.02869016
+Bottom: 4603301.21754857
+Right: 275010.02722194
+Top: 4603333.21608027
+Center X: 274994.02795605
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 2048
+Left: 275003.62751559
+Bottom: 4603301.21754857
+Right: 275035.62604737
+Top: 4603333.21608027
+Center X: 275019.62678148
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y02048.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 2048
+Left: 275029.22634101
+Bottom: 4603301.21754857
+Right: 275061.22487279
+Top: 4603333.21608027
+Center X: 275045.22560690
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y02048.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 2048
+Left: 275054.82516643
+Bottom: 4603301.21754857
+Right: 275078.72406985
+Top: 4603333.21608027
+Center X: 275066.77461814
+Center Y: 4603317.21681442
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 2560
+Left: 274798.83691221
+Bottom: 4603275.61872321
+Right: 274830.83544398
+Top: 4603307.61725491
+Center X: 274814.83617809
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 2560
+Left: 274824.43573763
+Bottom: 4603275.61872321
+Right: 274856.43426941
+Top: 4603307.61725491
+Center X: 274840.43500352
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 2560
+Left: 274850.03456305
+Bottom: 4603275.61872321
+Right: 274882.03309483
+Top: 4603307.61725491
+Center X: 274866.03382894
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 2560
+Left: 274875.63338847
+Bottom: 4603275.61872321
+Right: 274907.63192025
+Top: 4603307.61725491
+Center X: 274891.63265436
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 2560
+Left: 274901.23221390
+Bottom: 4603275.61872321
+Right: 274933.23074567
+Top: 4603307.61725491
+Center X: 274917.23147979
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 2560
+Left: 274926.83103932
+Bottom: 4603275.61872321
+Right: 274958.82957110
+Top: 4603307.61725491
+Center X: 274942.83030521
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 2560
+Left: 274952.42986474
+Bottom: 4603275.61872321
+Right: 274984.42839652
+Top: 4603307.61725491
+Center X: 274968.42913063
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 2560
+Left: 274978.02869016
+Bottom: 4603275.61872321
+Right: 275010.02722194
+Top: 4603307.61725491
+Center X: 274994.02795605
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 2560
+Left: 275003.62751559
+Bottom: 4603275.61872321
+Right: 275035.62604737
+Top: 4603307.61725491
+Center X: 275019.62678148
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y02560.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 2560
+Left: 275029.22634101
+Bottom: 4603275.61872321
+Right: 275061.22487279
+Top: 4603307.61725491
+Center X: 275045.22560690
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y02560.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 2560
+Left: 275054.82516643
+Bottom: 4603275.61872321
+Right: 275078.72406985
+Top: 4603307.61725491
+Center X: 275066.77461814
+Center Y: 4603291.61798906
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 3072
+Left: 274798.83691221
+Bottom: 4603250.01989784
+Right: 274830.83544398
+Top: 4603282.01842955
+Center X: 274814.83617809
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 3072
+Left: 274824.43573763
+Bottom: 4603250.01989784
+Right: 274856.43426941
+Top: 4603282.01842955
+Center X: 274840.43500352
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 3072
+Left: 274850.03456305
+Bottom: 4603250.01989784
+Right: 274882.03309483
+Top: 4603282.01842955
+Center X: 274866.03382894
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 3072
+Left: 274875.63338847
+Bottom: 4603250.01989784
+Right: 274907.63192025
+Top: 4603282.01842955
+Center X: 274891.63265436
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 3072
+Left: 274901.23221390
+Bottom: 4603250.01989784
+Right: 274933.23074567
+Top: 4603282.01842955
+Center X: 274917.23147979
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 3072
+Left: 274926.83103932
+Bottom: 4603250.01989784
+Right: 274958.82957110
+Top: 4603282.01842955
+Center X: 274942.83030521
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 3072
+Left: 274952.42986474
+Bottom: 4603250.01989784
+Right: 274984.42839652
+Top: 4603282.01842955
+Center X: 274968.42913063
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 3072
+Left: 274978.02869016
+Bottom: 4603250.01989784
+Right: 275010.02722194
+Top: 4603282.01842955
+Center X: 274994.02795605
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 3072
+Left: 275003.62751559
+Bottom: 4603250.01989784
+Right: 275035.62604737
+Top: 4603282.01842955
+Center X: 275019.62678148
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y03072.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 3072
+Left: 275029.22634101
+Bottom: 4603250.01989784
+Right: 275061.22487279
+Top: 4603282.01842955
+Center X: 275045.22560690
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y03072.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 3072
+Left: 275054.82516643
+Bottom: 4603250.01989784
+Right: 275078.72406985
+Top: 4603282.01842955
+Center X: 275066.77461814
+Center Y: 4603266.01916370
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 3584
+Left: 274798.83691221
+Bottom: 4603224.42107248
+Right: 274830.83544398
+Top: 4603256.41960419
+Center X: 274814.83617809
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 3584
+Left: 274824.43573763
+Bottom: 4603224.42107248
+Right: 274856.43426941
+Top: 4603256.41960419
+Center X: 274840.43500352
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 3584
+Left: 274850.03456305
+Bottom: 4603224.42107248
+Right: 274882.03309483
+Top: 4603256.41960419
+Center X: 274866.03382894
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 3584
+Left: 274875.63338847
+Bottom: 4603224.42107248
+Right: 274907.63192025
+Top: 4603256.41960419
+Center X: 274891.63265436
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 3584
+Left: 274901.23221390
+Bottom: 4603224.42107248
+Right: 274933.23074567
+Top: 4603256.41960419
+Center X: 274917.23147979
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 3584
+Left: 274926.83103932
+Bottom: 4603224.42107248
+Right: 274958.82957110
+Top: 4603256.41960419
+Center X: 274942.83030521
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 3584
+Left: 274952.42986474
+Bottom: 4603224.42107248
+Right: 274984.42839652
+Top: 4603256.41960419
+Center X: 274968.42913063
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 3584
+Left: 274978.02869016
+Bottom: 4603224.42107248
+Right: 275010.02722194
+Top: 4603256.41960419
+Center X: 274994.02795605
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 3584
+Left: 275003.62751559
+Bottom: 4603224.42107248
+Right: 275035.62604737
+Top: 4603256.41960419
+Center X: 275019.62678148
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y03584.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 3584
+Left: 275029.22634101
+Bottom: 4603224.42107248
+Right: 275061.22487279
+Top: 4603256.41960419
+Center X: 275045.22560690
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y03584.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 3584
+Left: 275054.82516643
+Bottom: 4603224.42107248
+Right: 275078.72406985
+Top: 4603256.41960419
+Center X: 275066.77461814
+Center Y: 4603240.42033833
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 4096
+Left: 274798.83691221
+Bottom: 4603198.82224712
+Right: 274830.83544398
+Top: 4603230.82077882
+Center X: 274814.83617809
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 4096
+Left: 274824.43573763
+Bottom: 4603198.82224712
+Right: 274856.43426941
+Top: 4603230.82077882
+Center X: 274840.43500352
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 4096
+Left: 274850.03456305
+Bottom: 4603198.82224712
+Right: 274882.03309483
+Top: 4603230.82077882
+Center X: 274866.03382894
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 4096
+Left: 274875.63338847
+Bottom: 4603198.82224712
+Right: 274907.63192025
+Top: 4603230.82077882
+Center X: 274891.63265436
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 4096
+Left: 274901.23221390
+Bottom: 4603198.82224712
+Right: 274933.23074567
+Top: 4603230.82077882
+Center X: 274917.23147979
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 4096
+Left: 274926.83103932
+Bottom: 4603198.82224712
+Right: 274958.82957110
+Top: 4603230.82077882
+Center X: 274942.83030521
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 4096
+Left: 274952.42986474
+Bottom: 4603198.82224712
+Right: 274984.42839652
+Top: 4603230.82077882
+Center X: 274968.42913063
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 4096
+Left: 274978.02869016
+Bottom: 4603198.82224712
+Right: 275010.02722194
+Top: 4603230.82077882
+Center X: 274994.02795605
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 4096
+Left: 275003.62751559
+Bottom: 4603198.82224712
+Right: 275035.62604737
+Top: 4603230.82077882
+Center X: 275019.62678148
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y04096.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 4096
+Left: 275029.22634101
+Bottom: 4603198.82224712
+Right: 275061.22487279
+Top: 4603230.82077882
+Center X: 275045.22560690
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y04096.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 4096
+Left: 275054.82516643
+Bottom: 4603198.82224712
+Right: 275078.72406985
+Top: 4603230.82077882
+Center X: 275066.77461814
+Center Y: 4603214.82151297
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 4608
+Left: 274798.83691221
+Bottom: 4603173.22342176
+Right: 274830.83544398
+Top: 4603205.22195346
+Center X: 274814.83617809
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 4608
+Left: 274824.43573763
+Bottom: 4603173.22342176
+Right: 274856.43426941
+Top: 4603205.22195346
+Center X: 274840.43500352
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 4608
+Left: 274850.03456305
+Bottom: 4603173.22342176
+Right: 274882.03309483
+Top: 4603205.22195346
+Center X: 274866.03382894
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 4608
+Left: 274875.63338847
+Bottom: 4603173.22342176
+Right: 274907.63192025
+Top: 4603205.22195346
+Center X: 274891.63265436
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 4608
+Left: 274901.23221390
+Bottom: 4603173.22342176
+Right: 274933.23074567
+Top: 4603205.22195346
+Center X: 274917.23147979
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 4608
+Left: 274926.83103932
+Bottom: 4603173.22342176
+Right: 274958.82957110
+Top: 4603205.22195346
+Center X: 274942.83030521
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 4608
+Left: 274952.42986474
+Bottom: 4603173.22342176
+Right: 274984.42839652
+Top: 4603205.22195346
+Center X: 274968.42913063
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 4608
+Left: 274978.02869016
+Bottom: 4603173.22342176
+Right: 275010.02722194
+Top: 4603205.22195346
+Center X: 274994.02795605
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 4608
+Left: 275003.62751559
+Bottom: 4603173.22342176
+Right: 275035.62604737
+Top: 4603205.22195346
+Center X: 275019.62678148
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y04608.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 4608
+Left: 275029.22634101
+Bottom: 4603173.22342176
+Right: 275061.22487279
+Top: 4603205.22195346
+Center X: 275045.22560690
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y04608.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 4608
+Left: 275054.82516643
+Bottom: 4603173.22342176
+Right: 275078.72406985
+Top: 4603205.22195346
+Center X: 275066.77461814
+Center Y: 4603189.22268761
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 5120
+Left: 274798.83691221
+Bottom: 4603147.62459640
+Right: 274830.83544398
+Top: 4603179.62312810
+Center X: 274814.83617809
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 5120
+Left: 274824.43573763
+Bottom: 4603147.62459640
+Right: 274856.43426941
+Top: 4603179.62312810
+Center X: 274840.43500352
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 5120
+Left: 274850.03456305
+Bottom: 4603147.62459640
+Right: 274882.03309483
+Top: 4603179.62312810
+Center X: 274866.03382894
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 5120
+Left: 274875.63338847
+Bottom: 4603147.62459640
+Right: 274907.63192025
+Top: 4603179.62312810
+Center X: 274891.63265436
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 5120
+Left: 274901.23221390
+Bottom: 4603147.62459640
+Right: 274933.23074567
+Top: 4603179.62312810
+Center X: 274917.23147979
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 5120
+Left: 274926.83103932
+Bottom: 4603147.62459640
+Right: 274958.82957110
+Top: 4603179.62312810
+Center X: 274942.83030521
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 5120
+Left: 274952.42986474
+Bottom: 4603147.62459640
+Right: 274984.42839652
+Top: 4603179.62312810
+Center X: 274968.42913063
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 5120
+Left: 274978.02869016
+Bottom: 4603147.62459640
+Right: 275010.02722194
+Top: 4603179.62312810
+Center X: 274994.02795605
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 5120
+Left: 275003.62751559
+Bottom: 4603147.62459640
+Right: 275035.62604737
+Top: 4603179.62312810
+Center X: 275019.62678148
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y05120.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 5120
+Left: 275029.22634101
+Bottom: 4603147.62459640
+Right: 275061.22487279
+Top: 4603179.62312810
+Center X: 275045.22560690
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y05120.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 5120
+Left: 275054.82516643
+Bottom: 4603147.62459640
+Right: 275078.72406985
+Top: 4603179.62312810
+Center X: 275066.77461814
+Center Y: 4603163.62386225
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 5632
+Left: 274798.83691221
+Bottom: 4603122.02577104
+Right: 274830.83544398
+Top: 4603154.02430274
+Center X: 274814.83617809
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 5632
+Left: 274824.43573763
+Bottom: 4603122.02577104
+Right: 274856.43426941
+Top: 4603154.02430274
+Center X: 274840.43500352
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 5632
+Left: 274850.03456305
+Bottom: 4603122.02577104
+Right: 274882.03309483
+Top: 4603154.02430274
+Center X: 274866.03382894
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 5632
+Left: 274875.63338847
+Bottom: 4603122.02577104
+Right: 274907.63192025
+Top: 4603154.02430274
+Center X: 274891.63265436
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 5632
+Left: 274901.23221390
+Bottom: 4603122.02577104
+Right: 274933.23074567
+Top: 4603154.02430274
+Center X: 274917.23147979
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 5632
+Left: 274926.83103932
+Bottom: 4603122.02577104
+Right: 274958.82957110
+Top: 4603154.02430274
+Center X: 274942.83030521
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 5632
+Left: 274952.42986474
+Bottom: 4603122.02577104
+Right: 274984.42839652
+Top: 4603154.02430274
+Center X: 274968.42913063
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 5632
+Left: 274978.02869016
+Bottom: 4603122.02577104
+Right: 275010.02722194
+Top: 4603154.02430274
+Center X: 274994.02795605
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 5632
+Left: 275003.62751559
+Bottom: 4603122.02577104
+Right: 275035.62604737
+Top: 4603154.02430274
+Center X: 275019.62678148
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y05632.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 5632
+Left: 275029.22634101
+Bottom: 4603122.02577104
+Right: 275061.22487279
+Top: 4603154.02430274
+Center X: 275045.22560690
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y05632.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 5632
+Left: 275054.82516643
+Bottom: 4603122.02577104
+Right: 275078.72406985
+Top: 4603154.02430274
+Center X: 275066.77461814
+Center Y: 4603138.02503689
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 0
+Pixel offset Y: 6144
+Left: 274798.83691221
+Bottom: 4603096.42694568
+Right: 274830.83544398
+Top: 4603128.42547738
+Center X: 274814.83617809
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 512
+Pixel offset Y: 6144
+Left: 274824.43573763
+Bottom: 4603096.42694568
+Right: 274856.43426941
+Top: 4603128.42547738
+Center X: 274840.43500352
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1024
+Pixel offset Y: 6144
+Left: 274850.03456305
+Bottom: 4603096.42694568
+Right: 274882.03309483
+Top: 4603128.42547738
+Center X: 274866.03382894
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 1536
+Pixel offset Y: 6144
+Left: 274875.63338847
+Bottom: 4603096.42694568
+Right: 274907.63192025
+Top: 4603128.42547738
+Center X: 274891.63265436
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2048
+Pixel offset Y: 6144
+Left: 274901.23221390
+Bottom: 4603096.42694568
+Right: 274933.23074567
+Top: 4603128.42547738
+Center X: 274917.23147979
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 2560
+Pixel offset Y: 6144
+Left: 274926.83103932
+Bottom: 4603096.42694568
+Right: 274958.82957110
+Top: 4603128.42547738
+Center X: 274942.83030521
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3072
+Pixel offset Y: 6144
+Left: 274952.42986474
+Bottom: 4603096.42694568
+Right: 274984.42839652
+Top: 4603128.42547738
+Center X: 274968.42913063
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 3584
+Pixel offset Y: 6144
+Left: 274978.02869016
+Bottom: 4603096.42694568
+Right: 275010.02722194
+Top: 4603128.42547738
+Center X: 274994.02795605
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4096
+Pixel offset Y: 6144
+Left: 275003.62751559
+Bottom: 4603096.42694568
+Right: 275035.62604737
+Top: 4603128.42547738
+Center X: 275019.62678148
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y06144.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 640
+Pixel offset X: 4608
+Pixel offset Y: 6144
+Left: 275029.22634101
+Bottom: 4603096.42694568
+Right: 275061.22487279
+Top: 4603128.42547738
+Center X: 275045.22560690
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y06144.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 640
+Pixel offset X: 5120
+Pixel offset Y: 6144
+Left: 275054.82516643
+Bottom: 4603096.42694568
+Right: 275078.72406985
+Top: 4603128.42547738
+Center X: 275066.77461814
+Center Y: 4603112.42621153
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 0
+Pixel offset Y: 6656
+Left: 274798.83691221
+Bottom: 4603073.67798955
+Right: 274830.83544398
+Top: 4603102.82665202
+Center X: 274814.83617809
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 512
+Pixel offset Y: 6656
+Left: 274824.43573763
+Bottom: 4603073.67798955
+Right: 274856.43426941
+Top: 4603102.82665202
+Center X: 274840.43500352
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 1024
+Pixel offset Y: 6656
+Left: 274850.03456305
+Bottom: 4603073.67798955
+Right: 274882.03309483
+Top: 4603102.82665202
+Center X: 274866.03382894
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 1536
+Pixel offset Y: 6656
+Left: 274875.63338847
+Bottom: 4603073.67798955
+Right: 274907.63192025
+Top: 4603102.82665202
+Center X: 274891.63265436
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 2048
+Pixel offset Y: 6656
+Left: 274901.23221390
+Bottom: 4603073.67798955
+Right: 274933.23074567
+Top: 4603102.82665202
+Center X: 274917.23147979
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 2560
+Pixel offset Y: 6656
+Left: 274926.83103932
+Bottom: 4603073.67798955
+Right: 274958.82957110
+Top: 4603102.82665202
+Center X: 274942.83030521
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 3072
+Pixel offset Y: 6656
+Left: 274952.42986474
+Bottom: 4603073.67798955
+Right: 274984.42839652
+Top: 4603102.82665202
+Center X: 274968.42913063
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 3584
+Pixel offset Y: 6656
+Left: 274978.02869016
+Bottom: 4603073.67798955
+Right: 275010.02722194
+Top: 4603102.82665202
+Center X: 274994.02795605
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 4096
+Pixel offset Y: 6656
+Left: 275003.62751559
+Bottom: 4603073.67798955
+Right: 275035.62604737
+Top: 4603102.82665202
+Center X: 275019.62678148
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y06656.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 583
+Pixel offset X: 4608
+Pixel offset Y: 6656
+Left: 275029.22634101
+Bottom: 4603073.67798955
+Right: 275061.22487279
+Top: 4603102.82665202
+Center X: 275045.22560690
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y06656.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 583
+Pixel offset X: 5120
+Pixel offset Y: 6656
+Left: 275054.82516643
+Bottom: 4603073.67798955
+Right: 275078.72406985
+Top: 4603102.82665202
+Center X: 275066.77461814
+Center Y: 4603088.25232079
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00000_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 0
+Pixel offset Y: 7168
+Left: 274798.83691221
+Bottom: 4603073.67798955
+Right: 274830.83544398
+Top: 4603077.22782666
+Center X: 274814.83617809
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x00512_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 512
+Pixel offset Y: 7168
+Left: 274824.43573763
+Bottom: 4603073.67798955
+Right: 274856.43426941
+Top: 4603077.22782666
+Center X: 274840.43500352
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01024_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 1024
+Pixel offset Y: 7168
+Left: 274850.03456305
+Bottom: 4603073.67798955
+Right: 274882.03309483
+Top: 4603077.22782666
+Center X: 274866.03382894
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x01536_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 1536
+Pixel offset Y: 7168
+Left: 274875.63338847
+Bottom: 4603073.67798955
+Right: 274907.63192025
+Top: 4603077.22782666
+Center X: 274891.63265436
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02048_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 2048
+Pixel offset Y: 7168
+Left: 274901.23221390
+Bottom: 4603073.67798955
+Right: 274933.23074567
+Top: 4603077.22782666
+Center X: 274917.23147979
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x02560_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 2560
+Pixel offset Y: 7168
+Left: 274926.83103932
+Bottom: 4603073.67798955
+Right: 274958.82957110
+Top: 4603077.22782666
+Center X: 274942.83030521
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03072_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 3072
+Pixel offset Y: 7168
+Left: 274952.42986474
+Bottom: 4603073.67798955
+Right: 274984.42839652
+Top: 4603077.22782666
+Center X: 274968.42913063
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x03584_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 3584
+Pixel offset Y: 7168
+Left: 274978.02869016
+Bottom: 4603073.67798955
+Right: 275010.02722194
+Top: 4603077.22782666
+Center X: 274994.02795605
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04096_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 4096
+Pixel offset Y: 7168
+Left: 275003.62751559
+Bottom: 4603073.67798955
+Right: 275035.62604737
+Top: 4603077.22782666
+Center X: 275019.62678148
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x04608_y07168.png
+Source: orthomosaic_cog.tif
+Width: 640
+Height: 71
+Pixel offset X: 4608
+Pixel offset Y: 7168
+Left: 275029.22634101
+Bottom: 4603073.67798955
+Right: 275061.22487279
+Top: 4603077.22782666
+Center X: 275045.22560690
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------
+Tile: tile_x05120_y07168.png
+Source: orthomosaic_cog.tif
+Width: 478
+Height: 71
+Pixel offset X: 5120
+Pixel offset Y: 7168
+Left: 275054.82516643
+Bottom: 4603073.67798955
+Right: 275078.72406985
+Top: 4603077.22782666
+Center X: 275066.77461814
+Center Y: 4603075.45290810
+CRS: EPSG:32617
+----------------------------------------

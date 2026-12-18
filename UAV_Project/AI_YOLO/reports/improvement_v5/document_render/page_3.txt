@@ -1,0 +1,30 @@
+3
+4. Đầu ra tọa độ để tích hợp
+TIF có 5598 × 7239 pixel, CRS EPSG:32617. Quét ô 640 pixel, chồng 25%, kích thước mạng 
+512. Bản xuất cuối có 189 vùng dự đoán sau lọc và ghép.
+Lớp Số dự đoán V4 IoU pixel V5 IoU pixel Confidence
+Nhà 49 0,572 0,573 0,050
+Xe 15 0,659 0,828 0,375
+Tán cây 52 0,221 0,284 0,125
+Đường 15 0,519 0,311 0,700
+Cỏ 58 0,463 0,404 0,575
+Ngưỡng V5 chọn bằng IoU pixel, lưới 0,05–0,85, bước 0,025. Đường/cỏ dùng 4 ô validation TIF 
+có cả nền cây bụi, các lớp khác dùng toàn bộ 15 ảnh validation. TIF dùng cùng ngữ cảnh ô quét 
+như triển khai. V4 dùng confidence 0,25. Cấu hình lọc không thay đổi AP.
+IoU pixel đo trên 18 ô TIF và được báo cáo riêng với AP đối tượng. Số dự đoán là số vùng mô 
+hình sinh ra. Các tán có thể bị gộp hoặc tách. Phần ngoài năm lớp là nền, không khẳng định đó là 
+một bản đồ phân loại đất trống đầy đủ.
+IoU đường và cỏ của bản xuất này giảm so với V4. Vì vậy V5 chưa tốt hơn toàn diện, vẫn giữ
+baseline_v4.pt để chạy đối chứng. Bàn giao kỹ thuật chưa đồng nghĩa nghiệm thu chất lượng mô 
+hình.
+Tệp trong results Người nhận sử dụng
+detections.csv ID, lớp, confidence, khung pixel toàn ảnh, ô chính và offset
+boxes.geojson Lớp khung bao trên bản đồ
+detections.geojson Lớp mặt nạ, có thể nhiều phần và có lỗ
+kiem_tra.html, base.jpg Trang xem ngoại tuyến
+metadata.json, checks.json Tham số, mã băm và kiểm tra tọa độ
+Khung CSV đã nằm trên raster gốc, không cộng offset thêm lần nữa. Pixel bắt đầu ở góc trên 
+trái, x sang phải và y xuống dưới. GeoJSON dùng WGS84 theo thứ tự kinh độ, vĩ độ. Bật một 
+trong hai lớp khung/mặt nạ để tránh nhân đôi đối tượng.
+Đã kiểm tra 378 hình học, khớp ID/CSV và sai số đổi ngược dưới 0,0001 pixel. GPS camera xác 
+nhận đúng khu vực. Độ chính xác định vị thực tế vẫn cần điểm khống chế độc lập.

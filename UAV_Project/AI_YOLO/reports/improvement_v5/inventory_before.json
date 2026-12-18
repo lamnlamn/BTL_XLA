@@ -1,0 +1,347 @@
+[
+  {
+    "path": ".github",
+    "bytes": 17925,
+    "MiB": 0.02
+  },
+  {
+    "path": ".venv",
+    "bytes": 665311988,
+    "MiB": 634.49
+  },
+  {
+    "path": "AI_YOLO",
+    "bytes": 3054068493,
+    "MiB": 2912.59
+  },
+  {
+    "path": "outputs",
+    "bytes": 172646204,
+    "MiB": 164.65
+  },
+  {
+    "path": "QualityReports.pdf",
+    "bytes": 11539213,
+    "MiB": 11.0
+  },
+  {
+    "path": "raw_images",
+    "bytes": 449180718,
+    "MiB": 428.37
+  },
+  {
+    "path": "reference",
+    "bytes": 191346598,
+    "MiB": 182.48
+  },
+  {
+    "path": "WebODM",
+    "bytes": 86006396,
+    "MiB": 82.02
+  },
+  {
+    "path": "AI_YOLO/.venv",
+    "bytes": 1401378287,
+    "MiB": 1336.46
+  },
+  {
+    "path": "AI_YOLO/dataset",
+    "bytes": 867827413,
+    "MiB": 827.62
+  },
+  {
+    "path": "AI_YOLO/DATA_SOURCES.md",
+    "bytes": 4823,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/delivery",
+    "bytes": 392848472,
+    "MiB": 374.65
+  },
+  {
+    "path": "AI_YOLO/HUONG_DAN_NANG_CAP.md",
+    "bytes": 3874,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/outputs",
+    "bytes": 133491754,
+    "MiB": 127.31
+  },
+  {
+    "path": "AI_YOLO/reports",
+    "bytes": 66488752,
+    "MiB": 63.41
+  },
+  {
+    "path": "AI_YOLO/run.ps1",
+    "bytes": 2417,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/runs",
+    "bytes": 172963661,
+    "MiB": 164.95
+  },
+  {
+    "path": "AI_YOLO/scripts",
+    "bytes": 173585,
+    "MiB": 0.17
+  },
+  {
+    "path": "AI_YOLO/SEGMENTATION.md",
+    "bytes": 5991,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/weights",
+    "bytes": 18879464,
+    "MiB": 18.0
+  },
+  {
+    "path": "AI_YOLO/dataset/audit_tif",
+    "bytes": 6332312,
+    "MiB": 6.04
+  },
+  {
+    "path": "AI_YOLO/dataset/cvat",
+    "bytes": 12094731,
+    "MiB": 11.53
+  },
+  {
+    "path": "AI_YOLO/dataset/detection",
+    "bytes": 81006113,
+    "MiB": 77.25
+  },
+  {
+    "path": "AI_YOLO/dataset/detection_ready",
+    "bytes": 12089136,
+    "MiB": 11.53
+  },
+  {
+    "path": "AI_YOLO/dataset/external",
+    "bytes": 578809546,
+    "MiB": 552.0
+  },
+  {
+    "path": "AI_YOLO/dataset/segment",
+    "bytes": 169375502,
+    "MiB": 161.53
+  },
+  {
+    "path": "AI_YOLO/dataset/target_candidates",
+    "bytes": 8120073,
+    "MiB": 7.74
+  },
+  {
+    "path": "AI_YOLO/dataset/segment/sampling",
+    "bytes": 10924,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/dataset/segment/sources",
+    "bytes": 37633573,
+    "MiB": 35.89
+  },
+  {
+    "path": "AI_YOLO/dataset/segment/versions",
+    "bytes": 131731005,
+    "MiB": 125.63
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/central.bin",
+    "bytes": 1048576,
+    "MiB": 1.0
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/draft_052d4e7268a3",
+    "bytes": 19584692,
+    "MiB": 18.68
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/image",
+    "bytes": 547792251,
+    "MiB": 522.42
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/mask",
+    "bytes": 10318604,
+    "MiB": 9.84
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/provenance.json",
+    "bytes": 45968,
+    "MiB": 0.04
+  },
+  {
+    "path": "AI_YOLO/dataset/external/floodnet/stats.csv",
+    "bytes": 19455,
+    "MiB": 0.02
+  },
+  {
+    "path": "AI_YOLO/outputs/segment/orthomosaic_cog_20261215_211138",
+    "bytes": 4217836,
+    "MiB": 4.02
+  },
+  {
+    "path": "AI_YOLO/outputs/segment/orthomosaic_cog_20261215_211341",
+    "bytes": 2731363,
+    "MiB": 2.6
+  },
+  {
+    "path": "AI_YOLO/outputs/segment/orthomosaic_cog_20261215_215259",
+    "bytes": 5501897,
+    "MiB": 5.25
+  },
+  {
+    "path": "AI_YOLO/outputs/segment/orthomosaic_cog_20261217_200855",
+    "bytes": 6073352,
+    "MiB": 5.79
+  },
+  {
+    "path": "AI_YOLO/outputs/segment/orthomosaic_cog_20261217_203134",
+    "bytes": 5902382,
+    "MiB": 5.63
+  },
+  {
+    "path": "AI_YOLO/reports/crs_check.json",
+    "bytes": 757,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/docx_render",
+    "bytes": 2281519,
+    "MiB": 2.18
+  },
+  {
+    "path": "AI_YOLO/reports/evaluation_4d1c202112cd",
+    "bytes": 52655646,
+    "MiB": 50.22
+  },
+  {
+    "path": "AI_YOLO/reports/export_final.log",
+    "bytes": 1421,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/export_V2.log",
+    "bytes": 1235,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/export_V3.log",
+    "bytes": 1241,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/finish.log",
+    "bytes": 3926,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/ket_qua_boruszyn.md",
+    "bytes": 6121,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/ket_qua_floodnet.md",
+    "bytes": 3080,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/label_encoding.csv",
+    "bytes": 18648,
+    "MiB": 0.02
+  },
+  {
+    "path": "AI_YOLO/reports/label_encoding.json",
+    "bytes": 1092,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/package_smoke.tif",
+    "bytes": 980990,
+    "MiB": 0.94
+  },
+  {
+    "path": "AI_YOLO/reports/pixel_final.log",
+    "bytes": 1921,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/reports/qa",
+    "bytes": 8429605,
+    "MiB": 8.04
+  },
+  {
+    "path": "AI_YOLO/reports/ra_soat_v1.md",
+    "bytes": 12643,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/review_368b4742b0d7.html",
+    "bytes": 90589,
+    "MiB": 0.09
+  },
+  {
+    "path": "AI_YOLO/reports/review_4d1c202112cd.html",
+    "bytes": 790634,
+    "MiB": 0.75
+  },
+  {
+    "path": "AI_YOLO/reports/review_be5effc1a571.html",
+    "bytes": 793621,
+    "MiB": 0.76
+  },
+  {
+    "path": "AI_YOLO/reports/tiles_v1.csv",
+    "bytes": 9167,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/train_adaptation.log",
+    "bytes": 156116,
+    "MiB": 0.15
+  },
+  {
+    "path": "AI_YOLO/reports/train_floodnet.log",
+    "bytes": 163479,
+    "MiB": 0.16
+  },
+  {
+    "path": "AI_YOLO/reports/train_resume.log",
+    "bytes": 52441,
+    "MiB": 0.05
+  },
+  {
+    "path": "AI_YOLO/reports/V2_benchmark.log",
+    "bytes": 10348,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/V3_benchmark.log",
+    "bytes": 9790,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/V4_benchmark.log",
+    "bytes": 9771,
+    "MiB": 0.01
+  },
+  {
+    "path": "AI_YOLO/reports/viewer_check.js",
+    "bytes": 2951,
+    "MiB": 0.0
+  },
+  {
+    "path": "AI_YOLO/delivery/nguoi3_20261217",
+    "bytes": 202128372,
+    "MiB": 192.76
+  },
+  {
+    "path": "AI_YOLO/delivery/nguoi3_20261217.zip",
+    "bytes": 190720100,
+    "MiB": 181.88
+  }
+]

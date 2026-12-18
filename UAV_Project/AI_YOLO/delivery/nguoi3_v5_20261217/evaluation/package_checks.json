@@ -1,0 +1,13 @@
+{
+  "model_sha256": "abe084b7ebab83ddb2e860dcad1eac337840d72768443979b8537077cdd7b68e",
+  "local_links": "passed",
+  "objects": 189,
+  "source_images": "single canonical copy, snapshot regeneration passed after relocation",
+  "packaged_regression": "7 passed using packaged scripts",
+  "packaged_inference": "Packaged run.ps1 and weights on a 640x640 georeferenced RGB/A fixture",
+  "html_javascript": "node --check passed",
+  "html_interaction": "not tested in browser",
+  "clean_machine_installation": "not tested",
+  "source_tif_included": false,
+  "python_environment_included": false
+}

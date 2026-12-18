@@ -1,0 +1,15 @@
+{
+  "run": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\v5_43d183df828e_20261217_213035",
+  "data": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\43d183df828e\\data.yaml",
+  "imgsz": 512,
+  "frozen_layers": 10,
+  "recipe": {
+    "lr": 0.00045,
+    "warmup_bias_lr": 0.00045,
+    "targets": [
+      "building",
+      "road",
+      "grass"
+    ]
+  }
+}

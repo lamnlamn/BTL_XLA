@@ -1,0 +1,1253 @@
+{
+  "url": "https://huggingface.co/datasets/torchgeo/floodnet/resolve/c5ea256ffb7832d5ae78cda3f4b812521faf32c5/floodnet.zip",
+  "files": [
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6332.jpg",
+      "bytes": 5122019,
+      "crc32": 3079599451,
+      "sha256": "45b81e9f7f79aa3e701eecc24c4db56103c56d4689170398092980a03f15977e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6332_lab.png",
+      "bytes": 25733,
+      "crc32": 3880871863,
+      "sha256": "8567112a7cbacba32ccb61ea4753d4aac20d1ab7a8525608678cdc6e54274a70"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6338.jpg",
+      "bytes": 5076082,
+      "crc32": 81066549,
+      "sha256": "f6a6d74f47d9a092244fe978dfd15d25a13954097f819e870dc81f1a4079f31b"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6338_lab.png",
+      "bytes": 27544,
+      "crc32": 2066732544,
+      "sha256": "7b48e4c20cb75865726e63b91bf1429e264b6dd15f6488b879aff8ca4bbd9e3a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6348.jpg",
+      "bytes": 5062028,
+      "crc32": 489064742,
+      "sha256": "6e2664fec68e009aa86bd7d800e1dac9928cdceb7664bf3ff469d91ea384a4d9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6348_lab.png",
+      "bytes": 21144,
+      "crc32": 3272461279,
+      "sha256": "59ab4fd305d346e5df360d3af43ce6d730a1fb327ffba019b121efdc02d404b3"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6368.jpg",
+      "bytes": 5096593,
+      "crc32": 3655280012,
+      "sha256": "8e953e6c01433d93d9275f2ef4f643b3cc1f5f6a6f8a1e44da2396dd967bdd02"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6368_lab.png",
+      "bytes": 18826,
+      "crc32": 3178562513,
+      "sha256": "9764d01eea8d01ccb635648795749a83ff29180d8aac5da0272466c84d33d50d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6393.jpg",
+      "bytes": 4986481,
+      "crc32": 1685645996,
+      "sha256": "c372b70f1e267bf13d268ca6c961f38e28ce1a141c8caeec629a882e310b1e76"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6393_lab.png",
+      "bytes": 21108,
+      "crc32": 3098813398,
+      "sha256": "a24f8878721d585ca884ab79d6a9ac5e0cc0bdb73aca77c9125548229d5926f9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6413.jpg",
+      "bytes": 5247181,
+      "crc32": 1289257645,
+      "sha256": "13256a97262c50b2073523c9c330a6dfea42a85c301de5cf6cef7b6c86ee2522"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6413_lab.png",
+      "bytes": 30061,
+      "crc32": 428588617,
+      "sha256": "ca0443fabc8140b4e672e6b46fca1878f371502c7ab5844169dd0db2957ff7dc"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6421.jpg",
+      "bytes": 5090533,
+      "crc32": 4189959511,
+      "sha256": "2e9e5e76bec452ff5c6d6cd889a1ca8774bdb5c71adc4d6e88f9859e6154a48a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6421_lab.png",
+      "bytes": 35718,
+      "crc32": 2152745612,
+      "sha256": "35642dde387191e2daeedbd9c9680437c979b25c1ea8a921d0ae36dba780ef34"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6426.jpg",
+      "bytes": 5148531,
+      "crc32": 1306973055,
+      "sha256": "3650d5607b8d07b559e8f1338c026a9c9d2ed104b4e0bdc2478e7912174a0256"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6426_lab.png",
+      "bytes": 41228,
+      "crc32": 2568141860,
+      "sha256": "26978f1681e34245d3dff595562bd31ee45ea535799c3d0ddc03bc3d49d74d8f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6430.jpg",
+      "bytes": 4939621,
+      "crc32": 805322318,
+      "sha256": "7885ea7ed8ebddfa3b2cd40a4eb4e6235d846e5320ceff955ea25cc0ac9eb59f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6430_lab.png",
+      "bytes": 44058,
+      "crc32": 1334015730,
+      "sha256": "f7e6932d94414e90d7fdd575d9da1d2e933b038cd9f88edde8a1b6ddd167bfc0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6437.jpg",
+      "bytes": 4914058,
+      "crc32": 448632764,
+      "sha256": "3219bafdd6489d2bcfa4c8b700ca759ed56dc920fd0d35f2df4e3ea548700295"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6437_lab.png",
+      "bytes": 26394,
+      "crc32": 3499916818,
+      "sha256": "b9d59977bb4cfd7ee17fe7051c65a6738c645dde8e012a48c4373b21eb65f776"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6465.jpg",
+      "bytes": 5117320,
+      "crc32": 3620416210,
+      "sha256": "c5c3f5ed975a81c2f57c0c06319f472efc4a3fe9fe7b8d4aab1af60c8e78083f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6465_lab.png",
+      "bytes": 49312,
+      "crc32": 3392154744,
+      "sha256": "cedb64000188f224197afefed0cf6eb6c9d63f295ffbac8642ec35a5cf0e04da"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6512.jpg",
+      "bytes": 5054436,
+      "crc32": 3127991058,
+      "sha256": "99c1bd29b96509aaed6acb243be4e767cad3b084e451a61649d92fcedc347202"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6512_lab.png",
+      "bytes": 24826,
+      "crc32": 3819238915,
+      "sha256": "f1e321d1824c795c6a0821ad6f0c0d8fc964b91fe5dfd3aa42018d7dab38555e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6535.jpg",
+      "bytes": 5416922,
+      "crc32": 488243776,
+      "sha256": "8ab6716758abea2bc0580dd272144c9ac7ed590ccad4e2d3009672b1c5c959c0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6535_lab.png",
+      "bytes": 37246,
+      "crc32": 1717818779,
+      "sha256": "5f15cac30f1db2a58b0bf14b6bd47bc6046dd931370b89506cf17d6ca682a742"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6556.jpg",
+      "bytes": 5164730,
+      "crc32": 4048585061,
+      "sha256": "a30231d931249029af2b25702abaeb9aa5b2e4dbf15b6d3e02cc7259a31e716c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6556_lab.png",
+      "bytes": 38989,
+      "crc32": 4110191451,
+      "sha256": "f470c515d6bdadc2e9376abb5e48ceb2fbbc82ae2f684316b3b7ea783d5df573"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6564.jpg",
+      "bytes": 5156492,
+      "crc32": 3641846592,
+      "sha256": "4296bd75fe1d5de81d79aa8dc67b363d86082b76907172062d7d26e5f4a25113"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6564_lab.png",
+      "bytes": 46496,
+      "crc32": 2592553906,
+      "sha256": "4b7858d33d02612671ed83589e7b3a3fb246d38fa0a2fb7350a3a7bcb5cda7f5"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6623.jpg",
+      "bytes": 7600370,
+      "crc32": 3871625832,
+      "sha256": "6b53001bc4729adc3ad6db793cb9115222af76cc1c0b153df8636a7b4b66142a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6623_lab.png",
+      "bytes": 30823,
+      "crc32": 3043498693,
+      "sha256": "4681723e9dfce6377c0eaea510f44443c5d15c1848740192632d0048337a204f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6628.jpg",
+      "bytes": 7725262,
+      "crc32": 2273774702,
+      "sha256": "583a128bcf793e12efc3243a08ec9db1676a9d842b33b2964997a61b039f5be0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6628_lab.png",
+      "bytes": 50283,
+      "crc32": 1140407117,
+      "sha256": "e3b597bc610fab8856653e1cd552c370f02c772e587640e6a866af7ddf98c914"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6646.jpg",
+      "bytes": 5095056,
+      "crc32": 3067838157,
+      "sha256": "397cda9decb8df5617cf1946b315614191bdf5558e709e752b2382ed64c795a1"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6646_lab.png",
+      "bytes": 35980,
+      "crc32": 3244025360,
+      "sha256": "24fd44d0ab464b463b470166395c90235ead4db068752e80267c0191b311e0f6"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6649.jpg",
+      "bytes": 5042239,
+      "crc32": 1807925557,
+      "sha256": "9575e13fb852b89efb1df12990d34cdb51e368a8ca896f7890bb94751ae954e3"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6649_lab.png",
+      "bytes": 40298,
+      "crc32": 1753553126,
+      "sha256": "a28e039d7747787ad16f85939dbeb3ab9d234c66288a75a90a25c1b06789b972"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6651.jpg",
+      "bytes": 5043003,
+      "crc32": 1788883223,
+      "sha256": "ebe17201d08ae4479f3f6ce126f59658e6f581c965d320c7e7cbea63c8107673"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6651_lab.png",
+      "bytes": 38895,
+      "crc32": 641185273,
+      "sha256": "68f646cb9380f4f32fbd56cb9f4ec57138c792081b5450eb74d6ef1923924b81"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6656.jpg",
+      "bytes": 5038080,
+      "crc32": 3167815132,
+      "sha256": "6a3407ab0bd3dd98db58514a88512d1e433d6785401c9904c6bf0d71f0594110"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6656_lab.png",
+      "bytes": 37530,
+      "crc32": 3830612118,
+      "sha256": "6e2ed4c3871418a4052d14179aeb33ebd74d318bf1908ab5ecff981f612134fe"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6788.jpg",
+      "bytes": 5077070,
+      "crc32": 938726686,
+      "sha256": "6259cf3bd26c855f75f382dde46426c6f8749c6170e3863cadc3a0a93c6be0c4"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6788_lab.png",
+      "bytes": 35073,
+      "crc32": 4134616825,
+      "sha256": "8047f5710aac6d5ee9c81d2f2ff17397425efb7b8e11469ac2adf6a6f04abc7c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6804.jpg",
+      "bytes": 5125046,
+      "crc32": 228374778,
+      "sha256": "bb50ff14d09eb1e5d68c70b953ffc1a724d679704ca85aaeb66e1533ac0f399d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6804_lab.png",
+      "bytes": 37041,
+      "crc32": 2170657218,
+      "sha256": "14b2d91cd01123ab8989fde223b4f41a25ea01138deaee2d1d7868eaa7d67252"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6824.jpg",
+      "bytes": 5743403,
+      "crc32": 1332201374,
+      "sha256": "a36f47607cc6791a0d9580d861766f52d233e5ba9fa78afd5ff9fa884e2d7e74"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6824_lab.png",
+      "bytes": 34618,
+      "crc32": 2079299186,
+      "sha256": "921cbdacc40a695dc6251ddb5375a47619b9f9531fc7bf51edded67cda3f3a30"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6832.jpg",
+      "bytes": 5039813,
+      "crc32": 3881146912,
+      "sha256": "7bfd39b07988a8d1aa382a704957adcf16df24674fcc0d5cc423470b0c4c457e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6832_lab.png",
+      "bytes": 49781,
+      "crc32": 2500737660,
+      "sha256": "332f08154d465dfa47aba0ef830fe3f8d8f08ac2fc4059ff8cf052d0460d14be"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6836.jpg",
+      "bytes": 5345060,
+      "crc32": 4154317763,
+      "sha256": "1d82d93e7c64e2ac82a3a8116b4a874a89eb7eaf9ec3a353b83f24e1a63266a8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6836_lab.png",
+      "bytes": 58752,
+      "crc32": 3316206396,
+      "sha256": "77dbe125a6b227cbe1bd5b13ea3f128037ead32c797c4a854c9ca680887ca3ce"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6838.jpg",
+      "bytes": 5205541,
+      "crc32": 15283118,
+      "sha256": "8849b70f114faf33173b74fe6a3c89910e0ed5b9665d4deed3abc9f293937187"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6838_lab.png",
+      "bytes": 54840,
+      "crc32": 444612914,
+      "sha256": "f3cbe18fea665332e84d88a8eade10bd19b79163365bec435811d79ef196c95e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6843.jpg",
+      "bytes": 5519416,
+      "crc32": 4003010330,
+      "sha256": "61db3836bed9720c56bed52d9edd558f48828f4e3b416402f62f7b670aeefedf"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6843_lab.png",
+      "bytes": 58202,
+      "crc32": 3954584403,
+      "sha256": "c88a6c95c626f3cd91b536214dce0d52942db2ef190bdba870da255663a86ff9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6854.jpg",
+      "bytes": 5212440,
+      "crc32": 3891784901,
+      "sha256": "9c241dd51593bfb2474d4fd34156ef9db7a3981b51bb7bf3c7a6a156c01b7218"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6854_lab.png",
+      "bytes": 40158,
+      "crc32": 2897276098,
+      "sha256": "6ea9003fab7b66b748ee5587e8540c4b8ec5343abf34b83648a8219c4059de9c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6860.jpg",
+      "bytes": 5194164,
+      "crc32": 938966034,
+      "sha256": "4a6481fb53304dd70a71a2d84cbd3d28456122d51390093eba39b47844aa6881"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6860_lab.png",
+      "bytes": 35640,
+      "crc32": 1358112968,
+      "sha256": "b15a4c896b08f918549e81c0fcb0670fd66a85c19c0296e7ea24f93169c6c33a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6918.jpg",
+      "bytes": 5267239,
+      "crc32": 2573575809,
+      "sha256": "7c9c230d5c09a4ff5e6f7d875ee1ed60de41d4f5b97d9a29720e405ecb31c090"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6918_lab.png",
+      "bytes": 32795,
+      "crc32": 1304578793,
+      "sha256": "2a32a91534c03f477320331f56dae2f57612d4259db6b0ac1d2557797e9a0d6e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6938.jpg",
+      "bytes": 5106832,
+      "crc32": 1619874315,
+      "sha256": "98930b0e9de1a72f6446609752ebe8e2b3d5085008434e3687476f2128351af1"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6938_lab.png",
+      "bytes": 30835,
+      "crc32": 1922106166,
+      "sha256": "cdc082c53d51cb12c7f5c67f858fcc02910559955a9078795a749ffc8bbc6ab1"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6960.jpg",
+      "bytes": 4995066,
+      "crc32": 660662302,
+      "sha256": "6b62e81490cfb0eee85ba391cde4092918b51f676862d39d62b39b635421b26a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6960_lab.png",
+      "bytes": 47396,
+      "crc32": 3643312364,
+      "sha256": "3ccd52c7dd0abae4cbc89215c421243097584682e90beb75743add9c6f79a7a2"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6978.jpg",
+      "bytes": 5017706,
+      "crc32": 2188505742,
+      "sha256": "ae2ff71f695b6e2b76c0cbf404613fe84673f3e5aacf5f9f2b15e996640fd260"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6978_lab.png",
+      "bytes": 30649,
+      "crc32": 1410582732,
+      "sha256": "ab1bc05bc9d138101a88d30fff29ff3ff0932e4114854e5533308ffdf35071fb"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6982.jpg",
+      "bytes": 5063232,
+      "crc32": 1299076828,
+      "sha256": "4602cdbbe61e946e1747abb6e50d36391844e43c81d9caef570bb4e532dc625d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6982_lab.png",
+      "bytes": 40692,
+      "crc32": 2480430875,
+      "sha256": "ed5d71c53c64c41c01494111ce4c145e4c1ec5a2ff8ece20120391967050c720"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6994.jpg",
+      "bytes": 8065734,
+      "crc32": 1994871024,
+      "sha256": "c4109367ea4522552b40ed422fa9e9923293b83298d08de8728ee230f05a0fcd"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6994_lab.png",
+      "bytes": 24372,
+      "crc32": 1990638857,
+      "sha256": "3e67d1e1e6ad48fa0ee4a4a1923ee007cf8c80ed0c4e7365c3f1ca1638111796"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/6997.jpg",
+      "bytes": 7379915,
+      "crc32": 661195588,
+      "sha256": "58185d3d334ae007d3a26474ac3ea3960c4c57afe4e3509c7155fe10b3a4d27e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/6997_lab.png",
+      "bytes": 23409,
+      "crc32": 1259795998,
+      "sha256": "5bd7d31b32b8cad35d4e59210a64db474c0db0dc7268fe66de7a9462160e9514"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7046.jpg",
+      "bytes": 5050931,
+      "crc32": 1273360687,
+      "sha256": "ba73a36689ca724edc6f3436db3ec489ffc2e0a0cfdd67faa49dd8b6f0ae8002"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7046_lab.png",
+      "bytes": 31505,
+      "crc32": 597014453,
+      "sha256": "7e46c9dbb28b89741fa854fa55fd9bd67318322f5c81c998d41a68d884149f5e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7049.jpg",
+      "bytes": 5246467,
+      "crc32": 3959968749,
+      "sha256": "a49e22ab107fb70d1907776323697adbaf8a85e8c2b509c7ed3893d58d47f0f3"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7049_lab.png",
+      "bytes": 24467,
+      "crc32": 2661262031,
+      "sha256": "5fcb9ed66828665b1b48470a256297ea0b83de829362b2e177ec5d3b88253845"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7078.jpg",
+      "bytes": 5470206,
+      "crc32": 3040558516,
+      "sha256": "840bc2d68002191b63331754bbe51a93adbfe8b07cea662487b4c07878533d5a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7078_lab.png",
+      "bytes": 17306,
+      "crc32": 2487223610,
+      "sha256": "b2e1a2815379753f05eeac3eafc11832f463e3b89b5bc343241a3ad82c4bc2f8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7109.jpg",
+      "bytes": 5037900,
+      "crc32": 2375143168,
+      "sha256": "601d3544cea8b41934d328bc60729782766859406737ba56b8a647df11ad96c8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7109_lab.png",
+      "bytes": 40197,
+      "crc32": 3261494905,
+      "sha256": "b5a990156bee2007ae61ed1934462e40ac4f27f0d5c8eef279c4d9c0b131c5fb"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7124.jpg",
+      "bytes": 5133669,
+      "crc32": 1478455756,
+      "sha256": "a7d242da24aef57ca75fba46582098b4d56a7790f66613bf8b47d9d92942a706"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7124_lab.png",
+      "bytes": 48737,
+      "crc32": 1374292677,
+      "sha256": "c02d994e5153c16058f642254908b147843707c124bf5dc7ddc7ed5996794742"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7128.jpg",
+      "bytes": 5071735,
+      "crc32": 1547333967,
+      "sha256": "eaf4ebf226aa1594cdd3e81f2b7f21d4ce2c5131fa4958486844581b3b7c9e00"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7128_lab.png",
+      "bytes": 49416,
+      "crc32": 3768648811,
+      "sha256": "2612a6892ee474932155b4bc59d87ddf9d4fd0e5f9dc0d2dd50534c8893c6eac"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7146.jpg",
+      "bytes": 5186782,
+      "crc32": 883804734,
+      "sha256": "9edf93be93dc67816186102bd40e384ee94d8d7d65cb7331bac0d6140d34ba02"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7146_lab.png",
+      "bytes": 55026,
+      "crc32": 468314197,
+      "sha256": "8c2910222398222f9d2496b4cc9b37caea98a9de1a06f03e21eb758712168726"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7192.jpg",
+      "bytes": 5089539,
+      "crc32": 232933057,
+      "sha256": "f7f120b53601b72550f244d2f96335d012cbe2b86f3849eb218a2b2511b01766"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7192_lab.png",
+      "bytes": 49288,
+      "crc32": 3928628571,
+      "sha256": "00577632ad5692ecfdf1cd61032a0c02bcbe812c52edfc9b4bbc2b9ee0962a16"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7219.jpg",
+      "bytes": 5008533,
+      "crc32": 1553287612,
+      "sha256": "7c7231dbf24d161c3674ace3b446d2ce305649be07099396c724667305e7bd05"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7219_lab.png",
+      "bytes": 21540,
+      "crc32": 3694975009,
+      "sha256": "536927fc3e9431bd034613b6537fa87f8b189b78d12fb7b6adf1dd00dad04180"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7238.jpg",
+      "bytes": 5058969,
+      "crc32": 3786977003,
+      "sha256": "b9b24cfcc1ce8ff1328bb60de1a8b95c91a56cbb2e94bc227145a80341c6b11f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7238_lab.png",
+      "bytes": 40317,
+      "crc32": 2598568111,
+      "sha256": "3c1b794af2aff9de1f0e5f7b22bcc3fc1b30700db7accec004ea6392af54ec93"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7646.jpg",
+      "bytes": 4894587,
+      "crc32": 1602352949,
+      "sha256": "66d95265e7fdbacba151292b3dc8c6a532b31b7f07f4c5c6df8c6887dc316b59"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7646_lab.png",
+      "bytes": 33978,
+      "crc32": 2775227969,
+      "sha256": "2b0cd9db4f35c6f3c7ba6eec22e9ce0e40b11c82e53b7035d106e5e351a5c51e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7650.jpg",
+      "bytes": 4900475,
+      "crc32": 1630745007,
+      "sha256": "a3abe54955d52861a899c6e0e1b46d8c0fd49f54dd319e93abccbdd25fab87e9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7650_lab.png",
+      "bytes": 31067,
+      "crc32": 1575801775,
+      "sha256": "2b81bc3d68d26002150187254bb022e9234e141eb6747a1fefae2bfa17ac7f86"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7654.jpg",
+      "bytes": 4931414,
+      "crc32": 53995297,
+      "sha256": "8c376ff3100316a96b5d7b7a96d04946386a37fdc8968fe64b64d255201163a2"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7654_lab.png",
+      "bytes": 24586,
+      "crc32": 3187843551,
+      "sha256": "799647320b803f5c7e34f326b07d69eeed18dd971165b39919187d4649336139"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7829.jpg",
+      "bytes": 5210410,
+      "crc32": 283740097,
+      "sha256": "fdb224ec8af0e09cb32639de5fc769fa432927745b9d07eb2024cee8e6e83538"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7829_lab.png",
+      "bytes": 30456,
+      "crc32": 1650251642,
+      "sha256": "223d6eb8aa9684bdbc699c8d67bd166b804dc18839c26b36e1f1fe38d6dae1e2"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7884.jpg",
+      "bytes": 5126641,
+      "crc32": 3167663315,
+      "sha256": "a7485b5822cd5a7c7880466d96595edcaa88c28e885d1c6b90619d52d8d31f2a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7884_lab.png",
+      "bytes": 26314,
+      "crc32": 1019273885,
+      "sha256": "4a7013a024b53630652d1778e1e69d443a7ba820a6c91d57cf77a407fcd573e6"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7893.jpg",
+      "bytes": 5107081,
+      "crc32": 4091820243,
+      "sha256": "53fc1261814d61303b47e7f8ce5b8e823810de8fc29a8775c915589484d53aef"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7893_lab.png",
+      "bytes": 30841,
+      "crc32": 785006567,
+      "sha256": "bfbd3cd68109083fc2a7d121d7a0a9bb5db322092901c078c8dc55712a52fa18"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7901.jpg",
+      "bytes": 5078550,
+      "crc32": 3556692859,
+      "sha256": "b30ab5b53891952c123bfdae4270c0c33a41e8a40a0a987fafd0b49559fb01cb"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7901_lab.png",
+      "bytes": 27620,
+      "crc32": 790400091,
+      "sha256": "236e9dd54e3d11b78a58b04afc4cd993b6307998355c2eac204d53439ff1fbdb"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7907.jpg",
+      "bytes": 5388677,
+      "crc32": 527555556,
+      "sha256": "7080db9363c8ddd25813641346588c3fc4ad60b8be8fcb5b7e607cdea57e5cbb"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7907_lab.png",
+      "bytes": 23713,
+      "crc32": 1418319353,
+      "sha256": "d7f837e01b13e2b600e31c999e177c732daa83dad020420b377fb97345bc95b8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7980.jpg",
+      "bytes": 5315815,
+      "crc32": 3123509669,
+      "sha256": "26a281901b44f3dfc535656dc6098ac243912620c10fefca01bd4b4dd038d081"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7980_lab.png",
+      "bytes": 28349,
+      "crc32": 4247408783,
+      "sha256": "c0f3bab08a0cb80868ccb3c088bfb1fa0a73ea10a47e74b5b490f9688291a22d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/7998.jpg",
+      "bytes": 5110479,
+      "crc32": 877214912,
+      "sha256": "0e2057e6bc4416811439367089acbb2a6b34c4edb93d59a2cabe771aa7c74728"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/7998_lab.png",
+      "bytes": 20912,
+      "crc32": 3001147604,
+      "sha256": "a3319e2ab3e2cd8cf91e92677a3d8826a9e3aee97a41d3b042d77462c5b8d603"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8068.jpg",
+      "bytes": 5419906,
+      "crc32": 239694024,
+      "sha256": "37830edbb4af18293d866b0a46f960580e47a63af96307f74dcddd73c1e855ca"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8068_lab.png",
+      "bytes": 29197,
+      "crc32": 2784521704,
+      "sha256": "3ca948ee3773253b80649590beacc9227003abdcdc41646ff4430693c35acc0e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8075.jpg",
+      "bytes": 5063473,
+      "crc32": 2947201945,
+      "sha256": "fd4e7dea0ee80b7b253540354e11a2c3cca325bb40ab3a3084c531d1d5a7844a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8075_lab.png",
+      "bytes": 21458,
+      "crc32": 2961601515,
+      "sha256": "928866967a4ed761d05ac2fc521479870e676a8edfc19d531ab117133433d397"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8086.jpg",
+      "bytes": 5023468,
+      "crc32": 3549085551,
+      "sha256": "3dc11c44c8159a403c20727b042e5bc0f92d8903ee9b850fa35e7b3918d287f8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8086_lab.png",
+      "bytes": 26027,
+      "crc32": 4049222393,
+      "sha256": "6e881b23a41f26319a3cc32ab6e4d7a56653e615147079c074194e96f248e196"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8094.jpg",
+      "bytes": 5189431,
+      "crc32": 2838444824,
+      "sha256": "15634778a2a105deb9cba4b11d2f00747929ee32699ece1fe21859d4a673973d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8094_lab.png",
+      "bytes": 25315,
+      "crc32": 3752314609,
+      "sha256": "86fdce5c4726da36f10eba4fc86f06cd4dfcb0c60063877834156e18a20e2e20"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8146.jpg",
+      "bytes": 5181360,
+      "crc32": 3935528625,
+      "sha256": "30da1ad50a4dd8e52259f61ddd8e73f0de2655c6088b966e1981ff6b9d5acd44"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8146_lab.png",
+      "bytes": 18183,
+      "crc32": 3748702303,
+      "sha256": "be53ebedd70d54ad1db7b5698d36b896cf64ec60e20b8750a8e60f0c498891d8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8157.jpg",
+      "bytes": 5291961,
+      "crc32": 927091663,
+      "sha256": "b3428119307cacc04489db5d64cabd1e9ff8afae404cc6ba810f7ab2af3fe3b0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8157_lab.png",
+      "bytes": 25703,
+      "crc32": 1250632336,
+      "sha256": "eadd3737d83e90dc809eabcc283e739d8d92a87e5d04e81a7de450be4f72b2b3"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8165.jpg",
+      "bytes": 5146311,
+      "crc32": 3823391875,
+      "sha256": "ee3b9c4fe5f29fdaf998ba92ce982ec381feb40913b69f8b4dc3551b112cc422"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8165_lab.png",
+      "bytes": 26019,
+      "crc32": 2900662075,
+      "sha256": "e57d81e489f3b1e21823a5b03f6d9299058d878cd55058fb9e06a301cf607f40"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8176.jpg",
+      "bytes": 5215531,
+      "crc32": 93850123,
+      "sha256": "5e2565d7c1dcf65a9bd962ad426cc1f92201159adce69aead96957b7bdfebc5c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8176_lab.png",
+      "bytes": 21786,
+      "crc32": 2460430085,
+      "sha256": "4b0c479195ffdfafa6e1b701cfa47342191205366fd96f69a90038f367d6a718"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8232.jpg",
+      "bytes": 5275331,
+      "crc32": 795564662,
+      "sha256": "50c1463e2d3c8f78a8041502f237f6a5e656f61a913e4e0efde6747646ecb65e"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8232_lab.png",
+      "bytes": 39041,
+      "crc32": 1502834757,
+      "sha256": "626441c559d5e4b26d9f16544f700fe46e99de6f91ea7f88755e2f0d41ab1572"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8322.jpg",
+      "bytes": 5641717,
+      "crc32": 1478014787,
+      "sha256": "dbe99842cf503a1f8c2581134b1536e9c4fbf267b80e0b5de03d25b9afbc0bc9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8322_lab.png",
+      "bytes": 29290,
+      "crc32": 4020020237,
+      "sha256": "70ed392ac5ea486eafaf6a80a7933f230e36248aecf922dcabeaf9643201adb8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8351.jpg",
+      "bytes": 5445287,
+      "crc32": 3997828578,
+      "sha256": "70b89a411ac02e223eea9ffc762c6c345f14721fc9642ead6af4e192101ddd95"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8351_lab.png",
+      "bytes": 26586,
+      "crc32": 337300859,
+      "sha256": "4cdea6f03aaa2dc555230487f5aa4cdfc318db0b01a4c17c2bbb3c6af1b067b9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8355.jpg",
+      "bytes": 5478781,
+      "crc32": 3759034888,
+      "sha256": "47833db36597cad7e2df9eedb8c53c00a91a0c11146193339a27d56cec905315"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8355_lab.png",
+      "bytes": 31253,
+      "crc32": 3227682498,
+      "sha256": "794a908b8505be07ba27101c5f4a636fcdda7dbe93e8fa4d4cc91ea554dabb5b"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8361.jpg",
+      "bytes": 5324363,
+      "crc32": 742505965,
+      "sha256": "03dd5c7f5812c2f8b3da25afb888ea25a32a374aa6630890fb1ca59bc20b9733"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8361_lab.png",
+      "bytes": 35604,
+      "crc32": 95865892,
+      "sha256": "579c5aa77bd079e36e3e60811c6934195489b69b2eeacc0072bb06b5d155dc07"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8398.jpg",
+      "bytes": 4957665,
+      "crc32": 2742613542,
+      "sha256": "0ea397a102663d5b8556003e9bcb12f97f0bcf7b1ec8d4b85b471abc4fae5ea9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8398_lab.png",
+      "bytes": 44413,
+      "crc32": 3076373606,
+      "sha256": "557612431650c319a3de691a8cb65de265ffcced7580a836a0b3895e7e11f940"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8405.jpg",
+      "bytes": 5148322,
+      "crc32": 1927664183,
+      "sha256": "30578b47fccf976ba79168743c3e9d988038a504b0ad1a92cee4133e59bcb8a4"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8405_lab.png",
+      "bytes": 28556,
+      "crc32": 3365991426,
+      "sha256": "aa67fe1b73458894a0ec7ec31f34992c780e2c6ca0e45c53c35705c3bc285a35"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8437.jpg",
+      "bytes": 5099076,
+      "crc32": 2022893491,
+      "sha256": "b48f1c40a32739b77c1346aef82bec2efbbed2cd8cc5e8e92049d914419a2cce"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8437_lab.png",
+      "bytes": 43361,
+      "crc32": 3011613281,
+      "sha256": "3d945746643ed9ef5830b4d56eb6abaa6685fb8b24d9fd715a022424e53465a0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8443.jpg",
+      "bytes": 4939472,
+      "crc32": 1382775747,
+      "sha256": "2f5bf41dfe19cfefca209ddc828804294b93d40f222265f0512021863ee27409"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8443_lab.png",
+      "bytes": 50692,
+      "crc32": 2728456211,
+      "sha256": "7a6e716951893743c7acb3871745480646c5bb5528c11264db3851f00d055bb9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8482.jpg",
+      "bytes": 4811149,
+      "crc32": 907006857,
+      "sha256": "6612ad16411772d90c499c7ded7db27051d66af1ad479c1c3dde8dcd220e45a7"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8482_lab.png",
+      "bytes": 73613,
+      "crc32": 2141559797,
+      "sha256": "5da66ef01084803b4b102c0630072de082bec7d4f93c0f96b8dd27805134aadc"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8488.jpg",
+      "bytes": 4980390,
+      "crc32": 4286952660,
+      "sha256": "62a41347535a304a5735dc39a726bdbe5a34a4ee9645a8a25bff5335af03417c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8488_lab.png",
+      "bytes": 66361,
+      "crc32": 3956516003,
+      "sha256": "6716d93290454d23f18ebba0f70513744821a2adb4e0d22306a5c6e47d273fdc"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8775.jpg",
+      "bytes": 5181112,
+      "crc32": 2422517761,
+      "sha256": "0e4f190715bfecf716c6ad5056e7e9d7baacff4dbc80c1dc1ab6d265ae32a4aa"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8775_lab.png",
+      "bytes": 22647,
+      "crc32": 1660785360,
+      "sha256": "320a7d8caa86a2c7a274d8cc723b6dfcd903909056b9af69015ed0ee4c1b2eca"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8786.jpg",
+      "bytes": 5428615,
+      "crc32": 3952582475,
+      "sha256": "1601e9bb174e69a86bba470de5077199abe1f5f98cd88c5446a6c893c12389e9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8786_lab.png",
+      "bytes": 25037,
+      "crc32": 3083645819,
+      "sha256": "c5c0a041d788bfb9d0fc21383322414aec141dd94a4661c1784ce6145acff055"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8822.jpg",
+      "bytes": 5164616,
+      "crc32": 2767516451,
+      "sha256": "2806917ca6ea08d72abc11a60fcbfe6ad91a617b1d5d3dfcf248d796af798395"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8822_lab.png",
+      "bytes": 37270,
+      "crc32": 1234752846,
+      "sha256": "02a8a380c2b10c9c9eaf2b293952abb332c342e5b40b3ae996046cb309e770cc"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8895.jpg",
+      "bytes": 5063706,
+      "crc32": 3732295537,
+      "sha256": "444e43996af8dc26d25e29de88f22a4946da300c7030ea5d4d196ca37a58c826"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8895_lab.png",
+      "bytes": 28195,
+      "crc32": 3565175725,
+      "sha256": "d633332af5a1bfacdccbb509240492db5b12b32a67702547874c3a026f1b4a4a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8911.jpg",
+      "bytes": 5068127,
+      "crc32": 3652730105,
+      "sha256": "93309b3358e517f7c2eaf130fa696734bae7fadfc643796e7f61c251585ddcdf"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8911_lab.png",
+      "bytes": 27342,
+      "crc32": 788227009,
+      "sha256": "a365b1d97d7d29b552108c880be824d0fc7029399ce1cca8334c594aadb3a860"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/8929.jpg",
+      "bytes": 5080090,
+      "crc32": 1754935664,
+      "sha256": "53035c8960c1cc0b5cc739f914b298757a6d6770f24ee5d518ca67b9c8cacb75"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/8929_lab.png",
+      "bytes": 24654,
+      "crc32": 3134733967,
+      "sha256": "cd4d3eb74347f2158a1888ea52f2dc51abd893731d537edec6fc1a1d86db1845"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9022.jpg",
+      "bytes": 4968987,
+      "crc32": 1729342990,
+      "sha256": "e22ffc156958eb5d5a7fc2857a694f24026d74ba152845ec82feea291ca36654"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9022_lab.png",
+      "bytes": 44470,
+      "crc32": 1037887014,
+      "sha256": "ab167417b2c4b179f1ed2a1eedd0de75847c52f2d4bee8411665a80b347d2b60"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9036.jpg",
+      "bytes": 4764575,
+      "crc32": 883420938,
+      "sha256": "56cd031e14e97dfb032f09bf0d22108d9cb8483c16cb500a4166852b8d3a8ca8"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9036_lab.png",
+      "bytes": 39246,
+      "crc32": 1816051002,
+      "sha256": "c6401ee4c76dc0bd0216f313cd40eafba820cf18957b934de4ea40d368490047"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9040.jpg",
+      "bytes": 5098763,
+      "crc32": 2436526526,
+      "sha256": "c3909cf52737150618bb039de229cddc18148b8098842a71cb9974729d38fd1b"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9040_lab.png",
+      "bytes": 57604,
+      "crc32": 2170136412,
+      "sha256": "ceabe47b85362afbbd6b872eee8d2ad53a036316668e6cfdddb3a915ffdae14c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9050.jpg",
+      "bytes": 5166288,
+      "crc32": 2852277709,
+      "sha256": "4501e89719f437b1c9549810521246b2665985e2c4ccc92a28aa1409af2434ee"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9050_lab.png",
+      "bytes": 41822,
+      "crc32": 2857605936,
+      "sha256": "d90cf7f9db5b468529119150ce01d10563ed2ece0d586964b1dd8fff0c1c25d5"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9061.jpg",
+      "bytes": 4998081,
+      "crc32": 524362774,
+      "sha256": "e9fa7dd3006f1f0d12df935530417748523c857a03619cd44e649aeffa7639d1"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9061_lab.png",
+      "bytes": 45852,
+      "crc32": 1066594853,
+      "sha256": "77554c3f16349c52131125e0cd6e8d3efe532c3d59c6df79f10d8cb95cf78855"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9066.jpg",
+      "bytes": 5279684,
+      "crc32": 1782351359,
+      "sha256": "0593cd209516e6f1eb57408c026911ce8f268ff8e21b3e75b0fb4e529a33c923"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9066_lab.png",
+      "bytes": 34997,
+      "crc32": 2071928578,
+      "sha256": "fad8655d70bcfbb17625e297738a75582a8247e51cb12ff57ea4f179508b5851"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9070.jpg",
+      "bytes": 5291057,
+      "crc32": 1148228202,
+      "sha256": "03b0aefc2f989e2e89efd823177c6a64a5cccef7b5b57489ab9064eedfe3765b"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9070_lab.png",
+      "bytes": 48059,
+      "crc32": 3521617395,
+      "sha256": "d25b93d293f535c8c42646e3f8edaa88f424a969ca8a5d391d68da821cef7617"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9080.jpg",
+      "bytes": 5141319,
+      "crc32": 181135067,
+      "sha256": "843c76cac1f615911d1ad4f66307226f450a260efbe55da84d5dd3934f1b28df"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9080_lab.png",
+      "bytes": 20910,
+      "crc32": 1094580785,
+      "sha256": "0037d422b725745bf8a2b8eaff839b04e52986ab8288320a9f4fa008d65ab140"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9086.jpg",
+      "bytes": 4951071,
+      "crc32": 1930825044,
+      "sha256": "6ede33fc8b577c5098d266a2b216d270d3e57622c624f0d6b600b1366ac8155d"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9086_lab.png",
+      "bytes": 23472,
+      "crc32": 4247846128,
+      "sha256": "5d06a9c5f3714af09cf3b508f9c4842914e802d201d5057cfc8769463309cf66"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9093.jpg",
+      "bytes": 5128525,
+      "crc32": 4029332228,
+      "sha256": "46318e8d7a21c6787936d293536d8b7a11bbea62a3c85027a9217aee480d96b2"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9093_lab.png",
+      "bytes": 47683,
+      "crc32": 3276403704,
+      "sha256": "ef22f1d3c9f9c743e0bd9c5a4c1ce98bfbe137a66685d0587914d28abf849fa4"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9095.jpg",
+      "bytes": 4917082,
+      "crc32": 2147208087,
+      "sha256": "f313bbe0ec5ef4874c7a0a0a5155fbd6b49ab6bf35c9c23468d2cc9fa7c43639"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9095_lab.png",
+      "bytes": 54591,
+      "crc32": 599138496,
+      "sha256": "71139d74c6a38ca5a0ae1414b0243552bf8c6cb3c5fe6772390aaa12a981ccab"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9106.jpg",
+      "bytes": 5211720,
+      "crc32": 434789957,
+      "sha256": "50fd3a627e848b9eaced8a4d0d803713a14fc779651c312d9c741996032f4231"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9106_lab.png",
+      "bytes": 46585,
+      "crc32": 253023829,
+      "sha256": "1fea41f6f9aa014d35f72d42d11d9468c71259502765c6af1f8ca16f97b2e9b9"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9278.jpg",
+      "bytes": 5165618,
+      "crc32": 936365065,
+      "sha256": "ab5d55113a9bd6fda467e820f693c45b2edd3f6bb87bf3e105cd92c989e4c060"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9278_lab.png",
+      "bytes": 21208,
+      "crc32": 3448313339,
+      "sha256": "c000c2d4c85fdcda591bf4ef952d79bedf62d474bd78b12ea562107a9cbf0296"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9287.jpg",
+      "bytes": 5281959,
+      "crc32": 3991578546,
+      "sha256": "c520ab86ae5af89dbcb8a834d7a6bcd9f695ef2b27deea7b58fc0b6c1cfb1219"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9287_lab.png",
+      "bytes": 25815,
+      "crc32": 500388537,
+      "sha256": "d6ea1a2e43e6c8ec87d4b3dabb1713e9c94ceba1f24a8ee70a57c029babc050a"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9343.jpg",
+      "bytes": 5153742,
+      "crc32": 2784349418,
+      "sha256": "7c2908b650e07e904e54af2c9477e5699a4480ac7795f6cbd493371bafd0337c"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9343_lab.png",
+      "bytes": 119454,
+      "crc32": 2807815463,
+      "sha256": "5e96e56c46b0b5d108df7d23087cc6f59572175f34be8914d6fef75029ddd853"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9365.jpg",
+      "bytes": 5074756,
+      "crc32": 2907003366,
+      "sha256": "ead11d32419a505197c8c2d99239bc8cb191f26e0d92e3280ec1d5ff640f5fc0"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9365_lab.png",
+      "bytes": 70156,
+      "crc32": 2033016059,
+      "sha256": "826b907741bf8d4d56b4c7b72400beacbe79c54654b5d889e947faa57969174f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9722.jpg",
+      "bytes": 5532193,
+      "crc32": 676806969,
+      "sha256": "9261c43beeddae4ea8d29f06edb45f296883b7af3933f8c8615cde81143894d6"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9722_lab.png",
+      "bytes": 39841,
+      "crc32": 2918951022,
+      "sha256": "6e5d10d959d75f2e39313ac689f72cc02f9619765153bd0a1486fce6602b7fd3"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9876.jpg",
+      "bytes": 5210772,
+      "crc32": 2735638253,
+      "sha256": "949096baf212930fa9eeda1cdf870d7a34b7255c4c8bb24daf28eaa5f74164d6"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9876_lab.png",
+      "bytes": 31535,
+      "crc32": 3026450352,
+      "sha256": "960b1f52b7112ffd6a48f5eea7151299bd71631d36808ad6deb9668954ac22a6"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/9925.jpg",
+      "bytes": 4957619,
+      "crc32": 1989360138,
+      "sha256": "e7e79c4c9e8649368c1418e01725cab91d86db16b6ed1bb4b9279a8f8c691fea"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/9925_lab.png",
+      "bytes": 36007,
+      "crc32": 506705502,
+      "sha256": "9b9218ccbe6400fc6af0832e2aff53d6a3a4699cefea385762001dcdfaffa411"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/10811.jpg",
+      "bytes": 5038039,
+      "crc32": 2142701656,
+      "sha256": "a3cc71ef4f83f37a847f1b6d7121ae4884f57f974c37b56325967f818ecdf38b"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/10811_lab.png",
+      "bytes": 44080,
+      "crc32": 1633383592,
+      "sha256": "81de7284f8bec8fc9bbc2395cc1e2e303a93a7d9282d20f5f7d4e9f53fca4bec"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/10817.jpg",
+      "bytes": 5384798,
+      "crc32": 73673175,
+      "sha256": "d95879aff5658c1156a8b34538cb5e9bc125e56cbb3d1c2208100bbb98dbfad4"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/10817_lab.png",
+      "bytes": 41795,
+      "crc32": 2034213385,
+      "sha256": "131b48c62b8be03bb6d488fc2bf42c1a2f14712c4273ec4462f737fc793e669f"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/image/10840.jpg",
+      "bytes": 7542769,
+      "crc32": 3188462465,
+      "sha256": "f5a5ef19adfe789eff2aebe38381026d42d5c5c85c58fbc7fee7e4147b11ad75"
+    },
+    {
+      "path": "floodnet/Train/Labeled/Non-Flooded/mask/10840_lab.png",
+      "bytes": 25810,
+      "crc32": 2652956658,
+      "sha256": "f6590d367fb9c25529613a0aa140fa8f3d93ebcc8cac4e779ce7d83e99b037d9"
+    }
+  ]
+}

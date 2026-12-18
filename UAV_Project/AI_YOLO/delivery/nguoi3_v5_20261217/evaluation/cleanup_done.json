@@ -1,0 +1,436 @@
+{
+  "scope": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO",
+  "bytes": 800558132.0,
+  "items": [
+    {
+      "relative": "dataset/external/floodnet/draft_052d4e7268a3",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\draft_052d4e7268a3",
+      "bytes": 19584692,
+      "reason": "Unused draft dataset"
+    },
+    {
+      "relative": "dataset/target_candidates",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\target_candidates",
+      "bytes": 8120073,
+      "reason": "Exploratory crops, fully reproducible from source TIF"
+    },
+    {
+      "relative": "dataset/segment/versions/052d4e7268a3",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\052d4e7268a3",
+      "bytes": 34202185,
+      "reason": "Untrained draft snapshot"
+    },
+    {
+      "relative": "dataset/segment/versions/dba4bbd472ac",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\dba4bbd472ac",
+      "bytes": 101728519,
+      "reason": "Intermediate V5 snapshot, no training run used it"
+    },
+    {
+      "relative": "reports/docx_render",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\docx_render",
+      "bytes": 2281519,
+      "reason": "Old V4 document render previews"
+    },
+    {
+      "relative": "reports/package_smoke.tif",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\package_smoke.tif",
+      "bytes": 980990,
+      "reason": "Reproducible V4 smoke fixture"
+    },
+    {
+      "relative": "reports/qa/package_smoke_predictions",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\qa\\package_smoke_predictions",
+      "bytes": 1206311,
+      "reason": "V4 smoke outputs"
+    },
+    {
+      "relative": "reports/viewer_check.js",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\viewer_check.js",
+      "bytes": 2951,
+      "reason": "Temporary extracted JavaScript for syntax checking"
+    },
+    {
+      "relative": "reports/qa/a08_x3740_y1450.png",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\qa\\a08_x3740_y1450.png",
+      "bytes": 498235,
+      "reason": "Rejected ambiguous diagnostic crop"
+    },
+    {
+      "relative": "reports/qa/target_candidates.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\reports\\qa\\target_candidates.jpg",
+      "bytes": 460676,
+      "reason": "Superseded candidate contact sheet"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/10840.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\10840.jpg",
+      "bytes": 7542769,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6338.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6338.jpg",
+      "bytes": 5076082,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6623.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6623.jpg",
+      "bytes": 7600370,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6628.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6628.jpg",
+      "bytes": 7725262,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6649.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6649.jpg",
+      "bytes": 5042239,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6788.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6788.jpg",
+      "bytes": 5077070,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6824.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6824.jpg",
+      "bytes": 5743403,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6854.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6854.jpg",
+      "bytes": 5212440,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6918.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6918.jpg",
+      "bytes": 5267239,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6994.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6994.jpg",
+      "bytes": 8065734,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/6997.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\6997.jpg",
+      "bytes": 7379915,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7046.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7046.jpg",
+      "bytes": 5050931,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7109.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7109.jpg",
+      "bytes": 5037900,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7124.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7124.jpg",
+      "bytes": 5133669,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7128.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7128.jpg",
+      "bytes": 5071735,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7146.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7146.jpg",
+      "bytes": 5186782,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7192.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7192.jpg",
+      "bytes": 5089539,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7219.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7219.jpg",
+      "bytes": 5008533,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7238.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7238.jpg",
+      "bytes": 5058969,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7829.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7829.jpg",
+      "bytes": 5210410,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7884.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7884.jpg",
+      "bytes": 5126641,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7893.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7893.jpg",
+      "bytes": 5107081,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7907.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7907.jpg",
+      "bytes": 5388677,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/7998.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\7998.jpg",
+      "bytes": 5110479,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8157.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8157.jpg",
+      "bytes": 5291961,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8165.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8165.jpg",
+      "bytes": 5146311,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8351.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8351.jpg",
+      "bytes": 5445287,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8355.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8355.jpg",
+      "bytes": 5478781,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8361.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8361.jpg",
+      "bytes": 5324363,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8398.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8398.jpg",
+      "bytes": 4957665,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8405.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8405.jpg",
+      "bytes": 5148322,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8437.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8437.jpg",
+      "bytes": 5099076,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8443.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8443.jpg",
+      "bytes": 4939472,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8482.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8482.jpg",
+      "bytes": 4811149,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8488.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8488.jpg",
+      "bytes": 4980390,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/8786.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\8786.jpg",
+      "bytes": 5428615,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9022.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9022.jpg",
+      "bytes": 4968987,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9093.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9093.jpg",
+      "bytes": 5128525,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9095.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9095.jpg",
+      "bytes": 4917082,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9278.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9278.jpg",
+      "bytes": 5165618,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9287.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9287.jpg",
+      "bytes": 5281959,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9343.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9343.jpg",
+      "bytes": 5153742,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/external/floodnet/image/9365.jpg",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\external\\floodnet\\image\\9365.jpg",
+      "bytes": 5074756,
+      "reason": "Downloaded FloodNet photograph excluded from all train/val/test sources"
+    },
+    {
+      "relative": "dataset/audit_tif/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\audit_tif\\labels\\test.cache",
+      "bytes": 10535,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/detection_ready/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\detection_ready\\labels\\train.cache",
+      "bytes": 5475,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/detection_ready/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\detection_ready\\labels\\val.cache",
+      "bytes": 1543,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/02a100eff77e/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\02a100eff77e\\labels\\train.cache",
+      "bytes": 1851403,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/02a100eff77e/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\02a100eff77e\\labels\\val.cache",
+      "bytes": 45105,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/368b4742b0d7/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\368b4742b0d7\\labels\\test.cache",
+      "bytes": 6361,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/43d183df828e/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\43d183df828e\\labels\\train.cache",
+      "bytes": 1831468,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/43d183df828e/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\43d183df828e\\labels\\val.cache",
+      "bytes": 44500,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\test.cache",
+      "bytes": 55076,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\train.cache",
+      "bytes": 265582,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\val.cache",
+      "bytes": 42994,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/90e24031a670/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\90e24031a670\\labels\\train.cache",
+      "bytes": 34213,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/90e24031a670/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\90e24031a670\\labels\\val.cache",
+      "bytes": 7118,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/be5effc1a571/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\be5effc1a571\\labels\\train.cache",
+      "bytes": 342972,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/be5effc1a571/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\be5effc1a571\\labels\\val.cache",
+      "bytes": 43234,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "delivery/nguoi3_20261217",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\delivery\\nguoi3_20261217",
+      "bytes": 202128372.0,
+      "reason": "Obsolete duplicate V4 handoff. V4 checkpoint, evaluation and historical Word/PDF retained."
+    },
+    {
+      "relative": "delivery/nguoi3_20261217.zip",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\delivery\\nguoi3_20261217.zip",
+      "bytes": 190720100,
+      "reason": "Obsolete duplicate V4 handoff. V4 checkpoint, evaluation and historical Word/PDF retained."
+    }
+  ],
+  "protected": [
+    "UAV_Project/raw_images",
+    "UAV_Project/outputs",
+    "UAV_Project/WebODM",
+    "UAV_Project/reference",
+    "UAV_Project/.venv",
+    "AI_YOLO/.venv",
+    "AI_YOLO/dataset/segment/sources",
+    "trained checkpoints and their evaluation records"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "V5_stage2_standard",
+  "weights": "D:\\Nam3\\X\u1eed l\u00fd \u1ea3nh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\v5_02a100eff77e_dfb011cb_20261217_220531\\weights\\best.pt",
+  "imgsz": 512,
+  "focus_score": 0.7148419418147991,
+  "meets_validation_target": false,
+  "metrics": {
+    "metrics/precision(B)": 0.6658488038329305,
+    "metrics/recall(B)": 0.5397753076284333,
+    "metrics/mAP50(B)": 0.626695341832273,
+    "metrics/mAP50-95(B)": 0.378352363332188,
+    "metrics/precision(M)": 0.7434974349689035,
+    "metrics/recall(M)": 0.5524305547620302,
+    "metrics/mAP50(M)": 0.6377506677417982,
+    "metrics/mAP50-95(M)": 0.38437024824836385,
+    "fitness": 0.7627226115805519
+  },
+  "classes": {
+    "building": {
+      "box_P": 0.8321724279324989,
+      "box_R": 0.6762774969505625,
+      "box_AP50": 0.7922876386469134,
+      "box_AP50_95": 0.5354486129981024,
+      "mask_P": 0.8524647475245869,
+      "mask_R": 0.6590909090909091,
+      "mask_AP50": 0.792073575130738,
+      "mask_AP50_95": 0.5591064295859731
+    },
+    "vehicle": {
+      "box_P": 0.6307035740180781,
+      "box_R": 0.7272727272727273,
+      "box_AP50": 0.7663197991876247,
+      "box_AP50_95": 0.3845871768681913,
+      "mask_P": 0.673437576688902,
+      "mask_R": 0.7272727272727273,
+      "mask_AP50": 0.7663197991876247,
+      "mask_AP50_95": 0.46292100942572584
+    },
+    "tree_crown": {
+      "box_P": 0.5973589022450958,
+      "box_R": 0.4918032786885246,
+      "box_AP50": 0.5588850438683138,
+      "box_AP50_95": 0.32163689740968104,
+      "mask_P": 0.6840576750565208,
+      "mask_R": 0.4918032786885246,
+      "mask_AP50": 0.5870627506092128,
+      "mask_AP50_95": 0.3123238020230835
+    },
+    "road": {
+      "box_P": 0.6040564825678678,
+      "box_R": 0.3888888888888889,
+      "box_AP50": 0.5128713031701778,
+      "box_AP50_95": 0.31636656105995664,
+      "mask_P": 0.8081514695181361,
+      "mask_R": 0.46935171241652685,
+      "mask_AP50": 0.5459909392994635,
+      "mask_AP50_95": 0.29746239742827363
+    },
+    "grass": {
+      "box_P": 0.664952632401112,
+      "box_R": 0.4146341463414634,
+      "box_AP50": 0.5031129242883352,
+      "box_AP50_95": 0.3337225683250085,
+      "mask_P": 0.6993757060563722,
+      "mask_R": 0.4146341463414634,
+      "mask_AP50": 0.4973062744819524,
+      "mask_AP50_95": 0.29003760277876334
+    }
+  },
+  "dataset": "02a100eff77e",
+  "training_dataset": "02a100eff77e",
+  "box_protocol": "mask_envelope",
+  "box_protocol_description": "Box AP is scored on pixel-edge mask envelopes, matching the CSV geometry. Detection-head box AP is reported separately. Ground truth and mask AP scoring are unchanged.",
+  "weights_sha256": "bce4d0217936e9110ee6ec306d6e11cdcf5b5883005bbf05546e53ccfc528b92",
+  "selection_rule": "Validation only. Prefer both mAP50 >= 0.60 and every class box/mask AP50 >= 0.50, then maximize worst house/road/grass AP50.",
+  "class_thresholds": {
+    "building": 0.072072,
+    "vehicle": 0.377377,
+    "tree_crown": 0.164164,
+    "road": 0.235235,
+    "grass": 0.164164
+  },
+  "threshold_selection": "Per-class mask F1 on validation only, confidence range 0.05 through 0.95. AP evaluation remains unchanged."
+}

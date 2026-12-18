@@ -1,0 +1,60 @@
+{
+  "version": "be5effc1a571",
+  "weights_sha256": "983462b7d0ac0209776dd95f0ae3b49592cf876897d493f631ab51fb865f7456",
+  "source_sha256": "cca1835c4042b8e7ea99463c6adad830eff6e6677840560ff246e654641479d0",
+  "class_names": [
+    "building",
+    "vehicle",
+    "tree_crown",
+    "road",
+    "grass"
+  ],
+  "checkpoint_selection": "See evaluation/selection.json for validation-only checkpoint selection.",
+  "inference": {
+    "weights": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\uav_be5effc1a571_f678830a_20261217_201137\\weights\\best.pt",
+    "source": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\outputs\\orthomosaic_cog.tif",
+    "weights_sha256": "983462b7d0ac0209776dd95f0ae3b49592cf876897d493f631ab51fb865f7456",
+    "source_sha256": "cca1835c4042b8e7ea99463c6adad830eff6e6677840560ff246e654641479d0",
+    "width": 5598,
+    "height": 7239,
+    "transform": [
+      0.049997705903701006,
+      0.0,
+      274798.8369122051,
+      0.0,
+      -0.049997705782774335,
+      4603435.6113817105
+    ],
+    "imgsz": 512,
+    "primary_tile": "highest confidence contributing tile, offsets already applied in CSV",
+    "box_geometry": "axis-aligned pixel envelope of the final mask transformed at all four corners",
+    "source_crs": "EPSG:32617",
+    "output_crs": "WGS84 longitude, latitude",
+    "bbox": "pixel edges on full image, origin top left",
+    "point": "interior point",
+    "tile_side": 640,
+    "confidence_threshold": 0.25,
+    "raw": 369,
+    "min_fragment_pixels": 64,
+    "review_only_roads": 0,
+    "review_min_conf": null,
+    "objects": 214,
+    "counts": {
+      "building": 21,
+      "vehicle": 18,
+      "tree_crown": 59,
+      "road": 37,
+      "grass": 79
+    },
+    "colors": {
+      "building": "#fb7185",
+      "vehicle": "#0284ff",
+      "tree_crown": "#16a34a",
+      "road": "#f59e0b",
+      "grass": "#bef264"
+    },
+    "surfaces": "union per class, max contributing score",
+    "test_data": null
+  },
+  "quality_status": "Technical handoff with experimental model. See report for per-domain results and limitations."
+}

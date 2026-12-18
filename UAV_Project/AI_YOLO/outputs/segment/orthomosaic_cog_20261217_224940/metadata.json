@@ -1,0 +1,53 @@
+{
+  "weights": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\v5_02a100eff77e_9546815c_20261217_223309\\weights\\best.pt",
+  "source": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\outputs\\orthomosaic_cog.tif",
+  "weights_sha256": "abe084b7ebab83ddb2e860dcad1eac337840d72768443979b8537077cdd7b68e",
+  "source_sha256": "cca1835c4042b8e7ea99463c6adad830eff6e6677840560ff246e654641479d0",
+  "width": 5598,
+  "height": 7239,
+  "transform": [
+    0.049997705903701006,
+    0.0,
+    274798.8369122051,
+    0.0,
+    -0.049997705782774335,
+    4603435.6113817105
+  ],
+  "imgsz": 512,
+  "primary_tile": "highest confidence contributing tile, offsets already applied in CSV",
+  "box_geometry": "axis-aligned pixel envelope of the final mask transformed at all four corners",
+  "source_crs": "EPSG:32617",
+  "output_crs": "WGS84 longitude, latitude",
+  "bbox": "pixel edges on full image, origin top left",
+  "point": "interior point",
+  "tile_side": 640,
+  "confidence_threshold": 0.05,
+  "raw": 494,
+  "class_confidence_thresholds": {
+    "building": 0.05,
+    "vehicle": 0.375,
+    "tree_crown": 0.125,
+    "road": 0.05,
+    "grass": 0.3
+  },
+  "min_fragment_pixels": 64,
+  "review_only_roads": 0,
+  "review_min_conf": null,
+  "objects": 228,
+  "counts": {
+    "building": 49,
+    "vehicle": 15,
+    "tree_crown": 52,
+    "road": 69,
+    "grass": 43
+  },
+  "colors": {
+    "building": "#fb7185",
+    "vehicle": "#0284ff",
+    "tree_crown": "#16a34a",
+    "road": "#f59e0b",
+    "grass": "#bef264"
+  },
+  "surfaces": "union per class, max contributing score",
+  "test_data": null
+}

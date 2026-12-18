@@ -1,0 +1,86 @@
+{
+  "name": "V5_stage3_standard",
+  "weights": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\runs\\segment\\v5_02a100eff77e_9546815c_20261217_223309\\weights\\best.pt",
+  "imgsz": 512,
+  "focus_score": 0.7246601554270138,
+  "meets_validation_target": true,
+  "metrics": {
+    "metrics/precision(B)": 0.6777470280219636,
+    "metrics/recall(B)": 0.5573417909604315,
+    "metrics/mAP50(B)": 0.613294190283327,
+    "metrics/mAP50-95(B)": 0.355364223322472,
+    "metrics/precision(M)": 0.6872406633754155,
+    "metrics/recall(M)": 0.5592113610764103,
+    "metrics/mAP50(M)": 0.6196140138725078,
+    "metrics/mAP50-95(M)": 0.3675762707219357,
+    "fitness": 0.7229404940444077
+  },
+  "classes": {
+    "building": {
+      "box_P": 0.8478626653817171,
+      "box_R": 0.6136363636363636,
+      "box_AP50": 0.7582319956903649,
+      "box_AP50_95": 0.5473987148569617,
+      "mask_P": 0.849269158512558,
+      "mask_R": 0.6136363636363636,
+      "mask_AP50": 0.7548649288485887,
+      "mask_AP50_95": 0.5440261890676443
+    },
+    "vehicle": {
+      "box_P": 0.5093010007784409,
+      "box_R": 0.8181818181818182,
+      "box_AP50": 0.7487921366763541,
+      "box_AP50_95": 0.3371810144998925,
+      "mask_P": 0.5140920951822611,
+      "mask_R": 0.8181818181818182,
+      "mask_AP50": 0.7542762671789566,
+      "mask_AP50_95": 0.4181629688004909
+    },
+    "tree_crown": {
+      "box_P": 0.5794298365698054,
+      "box_R": 0.5245901639344263,
+      "box_AP50": 0.5086018620981022,
+      "box_AP50_95": 0.2601909410080677,
+      "mask_P": 0.5809012907196729,
+      "mask_R": 0.5226492041606762,
+      "mask_AP50": 0.5364267821956596,
+      "mask_AP50_95": 0.27664263296378394
+    },
+    "road": {
+      "box_P": 0.7274965073447104,
+      "box_R": 0.4449914623981808,
+      "box_AP50": 0.5398867212561363,
+      "box_AP50_95": 0.33096026897577396,
+      "mask_P": 0.7241632688086858,
+      "mask_R": 0.43811036238806356,
+      "mask_AP50": 0.5139288122360622,
+      "mask_AP50_95": 0.3147874498413464
+    },
+    "grass": {
+      "box_P": 0.7246451300351443,
+      "box_R": 0.38530914665136845,
+      "box_AP50": 0.5109582356956778,
+      "box_AP50_95": 0.3010901772716644,
+      "mask_P": 0.7677775036538999,
+      "mask_R": 0.4034790570151303,
+      "mask_AP50": 0.5385732789032719,
+      "mask_AP50_95": 0.284262112936413
+    }
+  },
+  "dataset": "02a100eff77e",
+  "training_dataset": "02a100eff77e",
+  "box_protocol": "mask_envelope",
+  "box_protocol_description": "Box AP is scored on pixel-edge mask envelopes, matching the CSV geometry. Detection-head box AP is reported separately. Ground truth and mask AP scoring are unchanged.",
+  "weights_sha256": "abe084b7ebab83ddb2e860dcad1eac337840d72768443979b8537077cdd7b68e",
+  "selection_rule": "Validation only. Prefer both mAP50 >= 0.60 and every class box/mask AP50 >= 0.50, then maximize worst house/road/grass AP50.",
+  "class_thresholds": {
+    "building": 0.05,
+    "vehicle": 0.375,
+    "tree_crown": 0.125,
+    "road": 0.7,
+    "grass": 0.575
+  },
+  "threshold_selection": "Per-class pixel IoU, confidence grid 0.05 through 0.85 in 0.025 increments. Road/grass use the four TIF validation windows, including negative scrub, to match the target surface definition. Other classes use all 15 validation images. TIF pixels use the same 640px overlapping context windows as deployment. Union of masks per class. No test labels. AP scoring unchanged.",
+  "handoff_status": "technical_delivery_with_open_quality_gaps",
+  "quality_limitations": "Frozen test thresholds are not fully met. Grass AP50 remains below 0.50 on tif7. Exported road and grass pixel IoU on 18 diagnostic tiles are lower than V4. Baseline V4 retained. Same-site development assessment, no independent-site validation."
+}

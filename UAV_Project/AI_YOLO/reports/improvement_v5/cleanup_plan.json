@@ -1,0 +1,106 @@
+{
+  "scope": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO",
+  "bytes": 4587579,
+  "items": [
+    {
+      "relative": "dataset/audit_tif/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\audit_tif\\labels\\test.cache",
+      "bytes": 10535,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/detection_ready/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\detection_ready\\labels\\train.cache",
+      "bytes": 5475,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/detection_ready/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\detection_ready\\labels\\val.cache",
+      "bytes": 1543,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/02a100eff77e/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\02a100eff77e\\labels\\train.cache",
+      "bytes": 1851403,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/02a100eff77e/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\02a100eff77e\\labels\\val.cache",
+      "bytes": 45105,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/368b4742b0d7/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\368b4742b0d7\\labels\\test.cache",
+      "bytes": 6361,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/43d183df828e/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\43d183df828e\\labels\\train.cache",
+      "bytes": 1831468,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/43d183df828e/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\43d183df828e\\labels\\val.cache",
+      "bytes": 44500,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/test.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\test.cache",
+      "bytes": 55076,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\train.cache",
+      "bytes": 265582,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/4d1c202112cd/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\4d1c202112cd\\labels\\val.cache",
+      "bytes": 42994,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/90e24031a670/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\90e24031a670\\labels\\train.cache",
+      "bytes": 34213,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/90e24031a670/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\90e24031a670\\labels\\val.cache",
+      "bytes": 7118,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/be5effc1a571/labels/train.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\be5effc1a571\\labels\\train.cache",
+      "bytes": 342972,
+      "reason": "Regenerable Ultralytics label cache"
+    },
+    {
+      "relative": "dataset/segment/versions/be5effc1a571/labels/val.cache",
+      "path": "D:\\Nam3\\Xử lý ảnh\\BTL\\UAV_Project\\AI_YOLO\\dataset\\segment\\versions\\be5effc1a571\\labels\\val.cache",
+      "bytes": 43234,
+      "reason": "Regenerable Ultralytics label cache"
+    }
+  ],
+  "protected": [
+    "UAV_Project/raw_images",
+    "UAV_Project/outputs",
+    "UAV_Project/WebODM",
+    "UAV_Project/reference",
+    "UAV_Project/.venv",
+    "AI_YOLO/.venv",
+    "AI_YOLO/dataset/segment/sources",
+    "trained checkpoints and their evaluation records"
+  ]
+}
